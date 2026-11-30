@@ -87,6 +87,9 @@ export default function MinhasHorasView() {
   const [colaborador, setColaborador] = useState(() => localStorage.getItem('ponto:colaborador') || '')
   const [pin, setPin] = useState('')
   const [pinOk, setPinOk] = useState('') // PIN confirmado da sessão desta tela (só em memória)
+  // O administrador abre o dia de qualquer um sem o PIN da pessoa. Por isso
+  // a tela não pode mais usar o PIN como sinal de que já entrou.
+  const [liberado, setLiberado] = useState(false)
   const [dia, setDia] = useState(hojeLocal())
   const [dados, setDados] = useState<Dia | null>(null)
   const [linha, setLinha] = useState<PontoLinha[]>([])
@@ -118,6 +121,7 @@ export default function MinhasHorasView() {
       setErro(mensagemDeErro(error))
       if (/PIN/i.test(error.message)) {
         setPinOk('')
+        setLiberado(false)
         setDados(null)
       }
       return
@@ -126,16 +130,19 @@ export default function MinhasHorasView() {
   }
 
   async function entrar() {
-    if (!colaborador) return setErro('Escolha o seu nome.')
-    if (pin.length < 4) return setErro('Digite o seu PIN.')
+    if (!colaborador) return setErro('Escolha o nome.')
+    // Sem PIN só passa quem administra, e mesmo assim só para ler.
+    if (!admin && pin.length < 4) return setErro('Digite o seu PIN.')
     localStorage.setItem('ponto:colaborador', colaborador)
     setPinOk(pin)
     setPin('')
+    setLiberado(true)
     await carregar(pin)
   }
 
   function sair() {
     setPinOk('')
+    setLiberado(false)
     setDados(null)
     setLinha([])
     setAberto(null)
@@ -164,13 +171,15 @@ export default function MinhasHorasView() {
   }
 
   // --- Identificação --------------------------------------------------------
-  if (!pinOk) {
+  if (!liberado) {
     return (
       <div className="max-w-md mx-auto bg-white border border-slate-200 rounded-xl shadow-sm p-6 space-y-3">
         <div>
           <h2 className="text-base font-semibold text-slate-800">Minhas horas</h2>
           <p className="text-xs text-slate-500 mt-0.5">
-            Tempo ativo medido no seu computador, separado por projeto. Use o mesmo PIN do ponto.
+            {admin
+              ? 'Como administrador, você abre o dia de qualquer um sem PIN. Para lançar horas continua sendo preciso o PIN de quem trabalhou.'
+              : 'Tempo ativo medido no seu computador, separado por projeto. Use o mesmo PIN do ponto.'}
           </p>
         </div>
         <select
@@ -178,7 +187,7 @@ export default function MinhasHorasView() {
           value={colaborador}
           onChange={(e) => setColaborador(e.target.value)}
         >
-          <option value="">Seu nome…</option>
+          <option value="">{admin ? 'Escolha a pessoa…' : 'Seu nome…'}</option>
           {membros.map((m) => (
             <option key={m.nome} value={m.nome}>
               {m.nome}
@@ -190,7 +199,7 @@ export default function MinhasHorasView() {
           inputMode="numeric"
           autoComplete="off"
           className="w-full border border-slate-300 rounded-md px-3 py-2 text-sm tracking-widest"
-          placeholder="PIN"
+          placeholder={admin ? 'PIN — só para lançar' : 'PIN'}
           value={pin}
           onChange={(e) => setPin(e.target.value.replace(/\D/g, '').slice(0, 8))}
           onKeyDown={(e) => e.key === 'Enter' && entrar()}
@@ -201,7 +210,7 @@ export default function MinhasHorasView() {
           disabled={carregando}
           className="w-full bg-indigo-600 hover:bg-indigo-700 text-white text-sm font-medium rounded-md py-2 disabled:opacity-60"
         >
-          {carregando ? 'Abrindo…' : 'Ver minhas horas'}
+          {carregando ? 'Abrindo…' : admin && !pin ? 'Ver as horas' : 'Ver minhas horas'}
         </button>
         {fimDeSemana && admin && (
           <p className="text-[11px] text-amber-600">Fim de semana: liberado só para o administrador.</p>
@@ -610,6 +619,10 @@ function FormLancar({
 
   async function salvar() {
     setErro('')
+    // Lançar é assinar no nome de quem trabalhou: o administrador vê sem PIN,
+    // mas para lançar precisa do PIN da pessoa. O banco recusa de qualquer
+    // jeito; avisar aqui evita preencher tudo para tomar o erro no fim.
+    if (!pin) return setErro('Para lançar, saia e entre com o PIN de ' + colaborador + '.')
     if (!projeto) return setErro('Escolha o projeto.')
     if (horasFinais <= 0) return setErro('Informe as horas.')
     if (descricao.trim().length < 25) return setErro('Descreva o que foi feito (pelo menos 25 caracteres).')
@@ -762,7 +775,7 @@ function FormLancar({
       <div className="flex justify-end">
         <button
           onClick={salvar}
-          disabled={salvando}
+          disabled={salvando || !pin}
           className="bg-indigo-600 hover:bg-indigo-700 text-white text-sm font-medium rounded-md px-4 py-2 disabled:opacity-60"
         >
           {salvando ? 'Lançando…' : `Lançar ${fmtHoras(horasFinais)}`}
