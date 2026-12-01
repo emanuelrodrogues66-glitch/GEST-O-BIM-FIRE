@@ -661,6 +661,17 @@ export default function App() {
                 SENAPPEN <span className="text-[9px] text-slate-400">↗</span>
               </a>
             )}
+            {pode('licitacao.ver') && (
+              <a
+                href="/licitacao"
+                target="_blank"
+                rel="noopener"
+                className="text-xs font-medium px-3 py-1.5 rounded-md transition text-slate-500 hover:bg-slate-100 hover:text-slate-700 flex items-center gap-1"
+                title="Licitação — empenhos, separações, NFCe e orçamentos; abre em uma nova página"
+              >
+                Licitação <span className="text-[9px] text-slate-400">↗</span>
+              </a>
+            )}
             <a
               href="/ponto"
               target="_blank"
@@ -803,6 +814,7 @@ function SemAcessoAosProjetos({ pode }: { pode: (codigo: string) => boolean }) {
   const portas: [string, string][] = []
   if (pode('mef.ver')) portas.push(['/mef', 'MEF — instalação e manutenção'])
   if (pode('comercial.ver')) portas.push(['/comercial', 'Comercial'])
+  if (pode('licitacao.ver')) portas.push(['/licitacao', 'Licitação'])
   portas.push(['/ponto', 'Cartão ponto'])
 
   return (

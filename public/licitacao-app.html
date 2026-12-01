@@ -1,0 +1,815 @@
+<!doctype html>
+<html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Licitação Arapongas 448/2026 | Sistema de gestão</title>
+<style>
+:root{--bg:#f3f5f8;--surface:#fff;--ink:#202a37;--mut:#677384;--stroke:#dfe4eb;--red:#bb0b0b;--nav:#172438;--green:#087548;--yellow:#a26200;--blue:#1857a0}*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:14px/1.48 system-ui,'Segoe UI',Arial,sans-serif}header{background:var(--nav);color:white;padding:22px max(22px,calc((100vw - 1280px)/2)) 0}h1{font-size:24px;margin:0}header p{color:#c0cad7;margin:4px 0 16px}nav{display:flex;overflow-x:auto;gap:4px}nav button{border:0;background:none;color:#c6d2e0;padding:12px 15px;border-bottom:3px solid transparent;white-space:nowrap;cursor:pointer;font:inherit}nav button.active{border-color:#bb0b0b;color:white;font-weight:700}main{max-width:1320px;padding:22px;margin:auto}.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(155px,1fr));gap:12px;margin-bottom:20px}.stat,.panel,.split,.subpanel{background:var(--surface);border:1px solid var(--stroke);border-radius:11px}.stat{padding:14px}.stat b{display:block;font-size:24px;letter-spacing:-.6px}.stat span,.muted,.hint{color:var(--mut)}.toolbar{display:flex;gap:10px;align-items:center;flex-wrap:wrap;margin:12px 0 18px}.toolbar input[type=search]{min-width:280px;flex:1;max-width:520px}.btn{border:0;border-radius:7px;background:var(--red);color:white;padding:9px 13px;cursor:pointer;font:inherit;font-weight:650}.btn.alt{background:white;border:1px solid var(--stroke);color:var(--ink)}.btn.ghost{background:transparent;border:1px solid #ddbdba;color:var(--red)}.btn.sm{padding:5px 9px;font-size:12px}.panel{padding:18px;margin:14px 0}.panel>h2{margin:0 0 8px;font-size:19px}.split{margin:12px 0;overflow:hidden}.split>summary{list-style:none;cursor:pointer;padding:16px 18px;font-size:15px;font-weight:650;display:flex;gap:8px;align-items:center;flex-wrap:wrap}.split>summary::-webkit-details-marker{display:none}.split>summary:before{content:'▸';color:var(--mut)}.split[open]>summary:before{content:'▾'}.inside{border-top:1px solid var(--stroke);padding:16px 18px}.subpanel{padding:14px;margin:14px 0;background:#fafbfc}.subpanel h3{margin:0 0 12px;font-size:15px}.subhead{display:flex;align-items:center;justify-content:space-between;gap:8px;flex-wrap:wrap}.fields{display:grid;grid-template-columns:repeat(auto-fit,minmax(165px,1fr));gap:12px;margin:12px 0}.field{display:flex;flex-direction:column;gap:4px;font-size:12px;color:var(--mut);font-weight:650}.field input,.field select,.field textarea{width:100%;font:14px system-ui;color:var(--ink)}input,select,textarea{border:1px solid #cfd7e2;border-radius:6px;padding:8px 9px;background:#fff;min-width:0}textarea{min-height:67px;resize:vertical}.field.wide{grid-column:1/-1}.badge{display:inline-block;border-radius:100px;padding:3px 10px;font-size:12px;font-weight:700;white-space:nowrap}.ok{background:#def5e8;color:#087548}.err{background:#fbe3e0;color:#a32c25}.warn{background:#fff1d9;color:#8b5700}.neutral{background:#e9edf3;color:#455469}.gridtable{overflow-x:auto;background:white;border:1px solid var(--stroke);border-radius:8px;margin:11px 0}table{width:100%;border-collapse:collapse;font-size:13px}th{background:#24354b;color:white;text-align:left;white-space:nowrap}td,th{padding:9px 10px;border-bottom:1px solid #e9edf2;vertical-align:top}td.num,th.num{text-align:right;white-space:nowrap}tr:last-child td{border-bottom:0}td input[type=number]{width:75px}td input[type=date]{width:135px}td select{min-width:170px}.note{border-left:3px solid #aab8c9;padding:8px 12px;background:#f3f6fa;margin:10px 0;color:#4b5869}.stack{display:flex;gap:8px;flex-wrap:wrap;align-items:center}.original{white-space:pre-wrap;min-width:195px}.empty{text-align:center;color:var(--mut);padding:25px}.right{text-align:right}.danger{color:#aa2929}.one{max-width:340px}a{color:var(--blue)}.section-title{font-size:18px;margin:20px 0 10px}.tiny{font-size:12px}#toast{position:fixed;bottom:18px;right:22px;background:#1e2d42;color:#fff;padding:12px 17px;border-radius:9px;display:none;box-shadow:0 7px 28px #0003;z-index:20}@media print{header,button,.toolbar,.hideprint{display:none!important}main{max-width:none;padding:4px}details{break-inside:avoid}.inside{display:block}body{background:white}}@media(max-width:720px){header{padding:15px 12px 0}main{padding:12px}.inside{padding:10px}.fields{grid-template-columns:1fr 1fr}td,th{padding:7px}}
+
+/* Interface compacta, dados históricos preservados */
+header{padding-top:15px}h1{font-size:21px}header p{margin-bottom:10px}nav button{padding:10px 12px}main{padding:16px;max-width:1440px}.panel{padding:15px}.subpanel{padding:11px;margin:8px 0}.split>summary{padding:12px 14px}.inside{padding:12px 14px}.fields{gap:9px}.gridtable{margin:7px 0}.gridtable th,.gridtable td{padding:7px 9px}.compactrow{display:flex;gap:9px;align-items:center;flex-wrap:wrap}.compactrow .field{margin:0}.compactrow .btn{white-space:nowrap}.mini-kpis{display:flex;gap:18px;flex-wrap:wrap;margin:8px 0;color:var(--mut)}.mini-kpis strong{color:var(--ink)}.inline-notes{width:100%;min-height:42px}.itempick{min-width:255px;max-width:430px;width:100%}.price-cell{font-variant-numeric:tabular-nums;white-space:nowrap}.quote-block{margin:12px 0 20px}.quote-title{background:#20375b;color:white;padding:10px 12px;font-weight:700}.quote-head{padding:12px;background:#eef4fa;border:1px solid #dfe4eb}.quote-head small{display:block;color:#526070}.printonly{display:none}.thin{font-size:12px}.quote-layout{max-width:970px;margin:auto}.quote-box{border:1px solid #aebbd0;margin:12px 0}.quote-box table th{background:#317ab8}.quote-box table td{border:1px solid #dae1e9}.quote-total{background:#20375b;color:white;text-align:right;padding:9px 12px;font-weight:700}.light-section{background:#eef2f7;padding:11px;border-radius:7px}.quote-toggle{display:flex;align-items:center;gap:6px;font-size:12px}.quote-toggle input{min-width:auto}.small-field{max-width:150px}.single-line{white-space:nowrap}.muted a{color:inherit}.delineation{border-left:3px solid #9ab1cd;padding-left:10px}
+@media print{body.quote-print header,body.quote-print #app,body.quote-print #toast{display:none!important}body.quote-print #printQuote{display:block!important;position:static;max-width:100%;padding:0}.quote-box{break-inside:avoid}.quote-box th{color:#fff!important;background:#317ab8!important;print-color-adjust:exact}.quote-title,.quote-total{background:#20375b!important;color:#fff!important;print-color-adjust:exact}.quote-layout{max-width:none}}
+
+/* Tema vinho escuro, sem alterar os registros ou as regras de status */
+:root{--bg:#faf5f5;--surface:#ffffff;--ink:#2e2023;--mut:#765f65;--stroke:#e6d5d9;--red:#bb0b0b;--nav:#400d0d;--blue:#86273a}
+header{background:#400d0d}header p{color:#f0cfd6}
+nav button{color:#edd4db}nav button.active{color:white;border-color:#eaa5b1}
+.btn{background:#bb0b0b}.btn:hover{background:#661725}.btn.alt{background:#fff8f9;border-color:#d9b9c1;color:#5e1d2b}
+.btn.ghost{border-color:#d8a6b0;color:#bb0b0b}
+.split>summary:before{color:#87283b}
+.subpanel{background:#fffafb}.note{background:#fcf1f3;border-left-color:#9b4355;color:#5f3943}
+th, .quote-title, .quote-total{background:#880808!important;color:#fff!important}
+.quote-head{background:#fcf1f3;border-color:#e6d5d9}.quote-box table th{background:#7f293c!important}
+.light-section{background:#f9edf0}.delineation{border-left-color:#aa6977}
+input,select,textarea{border-color:#d8c5cb}input:focus,select:focus,textarea:focus{outline:2px solid #b35e70;outline-offset:1px}
+#toast{background:#531a29}
+@media print{.quote-title,.quote-total{background:#880808!important}.quote-box th{background:#7f293c!important}}
+
+/* Painel financeiro e histórico de atividades */
+.dashboard-heading{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;margin:2px 0 14px}
+.dashboard-heading h2{font-size:23px;margin:0;color:var(--nav)}
+.dashboard-cols{display:grid;grid-template-columns:minmax(0,1.08fr) minmax(0,.92fr);gap:15px;align-items:start}
+.money-cards{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:11px;margin-bottom:14px}
+.money-card{background:#fff;border:1px solid var(--stroke);border-radius:11px;padding:14px;box-shadow:0 3px 12px #50182608;border-top:4px solid #8b3145}
+.money-card .amount{font-size:22px;font-weight:800;line-height:1.2;overflow-wrap:anywhere;font-variant-numeric:tabular-nums}
+.money-card .caption{display:block;font-size:12px;color:var(--mut);margin-bottom:7px}
+.money-card.received{border-top-color:#1b8c63}.money-card.pending{border-top-color:#bd7b30}.money-card.unissued{border-top-color:#bb0b0b}
+.panel.dashboard-panel{margin:0 0 15px}.dashboard-panel h3{margin:0 0 12px;font-size:17px}
+.finance-track{display:flex;height:22px;overflow:hidden;border-radius:30px;background:#eadde0;margin:12px 0 10px}
+.finance-track span{height:100%;display:block;min-width:0;transition:width .25s}
+.legend-line{display:flex;align-items:center;gap:8px;margin:8px 0;font-size:13px}
+.legend-dot{width:11px;height:11px;border-radius:3px;flex:none}
+.legend-line strong{margin-left:auto;font-variant-numeric:tabular-nums}
+.finance-mini{display:grid;grid-template-columns:1fr 1fr;gap:12px;align-items:center}
+.donut{aspect-ratio:1;max-width:190px;width:100%;border-radius:100%;margin:auto;display:grid;place-items:center}
+.donut>div{border-radius:50%;background:white;width:62%;aspect-ratio:1;display:flex;align-items:center;justify-content:center;text-align:center;font-weight:750;font-size:15px;color:#bb0b0b;flex-direction:column}
+.donut small{font-weight:500;color:var(--mut);font-size:11px}
+.feed-list{list-style:none;margin:0;padding:0;max-height:590px;overflow-y:auto}
+.feed-item{display:flex;gap:11px;padding:12px 2px;border-bottom:1px solid var(--stroke)}
+.feed-item:last-child{border-bottom:0}.feed-symbol{width:32px;height:32px;display:grid;place-items:center;border-radius:50%;background:#f6e8ec;color:#81243a;flex:none;font-size:16px}
+.feed-main{min-width:0;flex:1}.feed-main strong{display:block;font-size:13px}.feed-main .small{font-size:12px;color:var(--mut);margin-top:4px}.feed-time{font-size:11px;color:var(--mut);white-space:nowrap}
+.feed-blank{padding:18px;background:#fff8f9;border-radius:9px;color:var(--mut);font-size:13px}
+@media(max-width:920px){.dashboard-cols{grid-template-columns:1fr}}@media(max-width:640px){.money-cards{grid-template-columns:1fr}.finance-mini{grid-template-columns:1fr 1fr}.dashboard-heading h2{font-size:20px}}
+
+.pending-table td.original{white-space:normal;min-width:210px;vertical-align:top;line-height:1.35}.pending-table .compact-item{display:block;margin:0 0 3px;overflow-wrap:anywhere}.pending-table td{vertical-align:top}.pending-table th:nth-child(3){width:32%}
+.doc-drop-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:8px;margin:8px 0}.doc-drop{border:1px dashed #b77d89;border-radius:8px;padding:12px;text-align:center;display:flex;flex-direction:column;align-items:center;gap:6px;background:#fff}.doc-drop small{color:#667085}.doc-drop.dragging{background:#f5dce3;border:2px solid #bb0b0b}.doc-modal{border:1px solid #bb0b0b;border-radius:10px;padding:20px;width:min(460px,90vw)}.doc-modal button{display:block;width:100%;margin:8px 0;text-align:left}.doc-modal::backdrop{background:#0005}
+.invoice-desc-cell{min-width:235px;width:28%}.invoice-desc{display:block;width:100%;min-width:210px;min-height:64px;resize:vertical;padding:7px 8px;font:inherit;color:var(--ink);background:var(--surface);border:1px solid var(--stroke);border-radius:6px;line-height:1.4}
+.category-sort{font:inherit;font-weight:600;color:inherit;background:transparent;border:1px solid currentColor;border-radius:5px;padding:6px 10px;cursor:pointer}th .category-sort{border:0;padding:0;color:inherit;white-space:nowrap}.category-sort:hover{text-decoration:underline}
+/* Controles compactos de ajuste cumulativo do saldo */
+.saldo-stepper{display:inline-flex;align-items:center;gap:6px;white-space:nowrap}
+.saldo-step{width:30px;height:30px;border:1px solid var(--line);border-radius:6px;background:var(--card);color:var(--fg);font-weight:800;font-size:19px;cursor:pointer;line-height:1}
+.saldo-step:hover,.saldo-step:focus-visible{border-color:#bb0b0b;color:#bb0b0b;outline-offset:2px}
+.saldo-step-total{min-width:29px;text-align:center;font-variant-numeric:tabular-nums;font-size:13px;font-weight:700}
+</style><style>.quick-import{border:1px solid #d8bfc5;background:#fcf6f7;border-radius:9px;padding:14px;margin:12px 0}.quick-import h3{margin:0 0 5px}.quick-import textarea{width:100%;min-height:112px;font:14px/1.6 monospace;resize:vertical}.quick-errors{white-space:pre-line;color:#a11d33;font-weight:600}.quick-errors:empty{display:none}.quick-import details{margin-top:8px}</style><style>.doc-compact{margin:6px 0 12px;min-width:0}.doc-files{display:flex;flex-wrap:wrap;align-items:center;gap:6px}.doc-file{display:inline-flex;align-items:center;gap:3px;max-width:100%;min-width:0}.doc-file-name{max-width:min(540px,70vw);overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.doc-add{margin:7px 0 0!important;border:0!important;background:transparent!important;box-shadow:none!important}.doc-add>summary{display:list-item!important;list-style:disclosure-closed!important;cursor:pointer;font-size:12px;font-weight:700;color:#bb0b0b;padding:5px 8px!important;border-radius:6px;background:#f9edf0;width:max-content;max-width:100%;border:0!important}.doc-add[open]>summary{list-style:disclosure-open!important}.doc-add>summary::before,.doc-add>summary::after{content:none!important}.doc-add .doc-drop-grid{margin:5px 0}.doc-add .doc-drop{padding:10px}</style><style>
+:root{color-scheme:light;--bg:#f8f5f6;--surface:#fff;--ink:#241d20;--mut:#695c63;--stroke:#e5d8dd;--red:#bb0b0b;--nav:#2b1010;--blue:#bb0b0b;--soft:#fff0f0;--accent:#bb0b0b;--head:#bb0b0b;--field:#fff;--line:#e9dfe3}
+:root[data-theme=dark]{color-scheme:dark;--bg:#130f14;--surface:#211a22;--ink:#f6edf1;--mut:#c3aeb9;--stroke:#49323e;--red:#bb0b0b;--nav:#200b0b;--blue:#ff7777;--soft:#321b1b;--accent:#bb0b0b;--head:#bb0b0b;--field:#271e28;--line:#44323d}
+header{background:var(--nav);border-bottom:1px solid var(--accent)}header p{color:#e8c9d4}.brandbar{display:flex;align-items:center;gap:16px;flex-wrap:wrap;padding-bottom:10px}.brand-logo{width:91px;height:80px;object-fit:contain;background:white;border-radius:9px;padding:4px}.brand-copy{flex:1;min-width:235px}.brand-copy p{margin:5px 0}.head-tools{display:flex;gap:8px;align-items:center;flex-wrap:wrap}.head-tools button{background:#ffffff12;color:white;border:1px solid #bb0b0b88;border-radius:7px;padding:8px 11px;cursor:pointer;font:inherit}.profile-label{max-width:220px;overflow:hidden;text-overflow:ellipsis;color:#fbd9e3;font-size:12px}.btn{background:var(--red)}.btn:hover{background:#940909}.btn.alt,.btn.ghost{background:var(--soft);border-color:var(--stroke);color:var(--blue)}nav button.active{border-color:var(--accent);text-shadow:0 0 12px #bb0b0b66}.split>summary:before,.doc-add>summary{color:var(--blue)}.doc-add>summary{background:var(--soft)}.subpanel,.note,.quick-import,.light-section,.feed-blank,.feed-symbol,.quote-head{background:var(--soft);color:var(--ink);border-color:var(--stroke)}.note{border-left-color:var(--accent)}.quick-errors,.danger{color:var(--blue)}.gridtable,.money-card,.doc-drop,.donut>div{background:var(--surface)}.doc-drop{border-color:var(--accent)}.doc-drop small,.quote-head small{color:var(--mut)}.doc-drop.dragging{background:var(--soft);border-color:var(--accent)}input,select,textarea,dialog{background:var(--field);color:var(--ink);border-color:var(--stroke)}input:focus,select:focus,textarea:focus{outline-color:var(--accent)}td,th{border-bottom-color:var(--line)}th,.quote-title,.quote-total,.quote-box table th{background:var(--head)!important;color:white!important}.quote-box table td{border-color:var(--stroke)}.dashboard-heading h2,.donut>div{color:var(--ink)}.money-card.unissued{border-top-color:var(--accent)}.money-card{box-shadow:none}.finance-track{background:var(--soft)}.feed-filter{display:flex;align-items:center;gap:8px;flex-wrap:wrap;margin:8px 0 12px}.feed-filter select{max-width:100%}.feed-time{white-space:normal;text-align:right}.feed-symbol{color:var(--blue)}#toast{background:var(--nav)}:root[data-theme=dark] .ok{background:#153d32;color:#8eeac2}:root[data-theme=dark] .warn{background:#493618;color:#ffd18b}:root[data-theme=dark] .err{background:#532538;color:#ff9bb0}:root[data-theme=dark] .neutral{background:#3b303c;color:#e7d4df}:root[data-theme=dark] .finance-mini [style*="color:"]{color:var(--ink)!important}dialog button:not(.btn){background:var(--soft);color:var(--ink);border:1px solid var(--stroke);border-radius:5px}#loginScreen{position:fixed;inset:0;z-index:100;background:var(--bg);display:grid;place-items:center;padding:18px;overflow:auto}#loginScreen[hidden]{display:none}.login-card{background:var(--surface);color:var(--ink);border:1px solid var(--stroke);border-top:4px solid var(--accent);border-radius:15px;padding:25px;width:min(440px,100%);box-shadow:0 15px 60px #0002}.login-card img{display:block;margin:0 auto 12px;width:110px;background:white;border-radius:8px;padding:4px}.login-card h2{text-align:center;margin:0 0 6px}.login-card form{display:grid;gap:12px;margin-top:20px}.login-card .btn{width:100%}.login-card .hint{font-size:12px}.login-error{color:var(--blue);font-size:13px;min-height:18px}.login-card label input{width:100%}.login-top{display:flex;justify-content:flex-end}.profile-dialog{width:min(460px,95vw);border:1px solid var(--stroke);border-radius:12px;padding:20px}.profile-dialog form{display:grid;gap:12px}.profile-dialog::backdrop{background:#0008}@media print{#loginScreen,.head-tools{display:none!important}:root[data-theme=dark]{color-scheme:light}body.quote-print #printQuote{color:#222;background:#fff}body.quote-print .quote-box td,body.quote-print .quote-head{background:#fff;color:#222}}
+</style><style>.batch-check{width:18px;height:18px;margin:0 7px 0 0;accent-color:#bb0b0b;flex:none;cursor:pointer}.batch-panel .toolbar{margin:7px 0}.batch-panel button:disabled{opacity:.45;cursor:not-allowed}@media print{body.quote-print .batch-layout{color:#172438;background:white}.batch-layout .quote-box{background:white;color:#172438;box-shadow:none;break-inside:auto}.batch-layout .quote-box tr{break-inside:avoid}.batch-layout .quote-box thead{display:table-header-group}.batch-layout .batch-ata+.batch-sheet{break-before:page}.batch-layout .batch-extra .quote-box{break-inside:avoid}.batch-layout .quote-box td{color:#172438;background:white}.batch-layout .quote-head{color:#172438;background:white}}</style><style>details[data-quote-index]:not([open]) > :not(summary){display:none!important} details[data-quote-index][open] > .inside{display:block}</style><style>.saldo-toggle{display:inline-flex;align-items:center;gap:9px;font-weight:700;cursor:pointer}.saldo-toggle input{width:18px;height:18px;accent-color:#bb0b0b}.batch-grand-total{margin:22px 0 8px;border:2px solid #20375b;background:#fff;color:#20375b;padding:18px}.batch-grand-total h2{font-size:18px;margin:0 0 8px}.batch-grand-total p{font-size:12px}.batch-grand-total table{border-collapse:collapse;width:100%;margin-top:14px}.batch-grand-total th,.batch-grand-total td{border:1px solid #c7d0dc;padding:11px 12px;color:#20375b;background:#fff!important}.batch-grand-total th{text-align:left}.batch-grand-total td{text-align:right;white-space:nowrap;font-weight:700}.batch-grand-total .batch-grand-row th,.batch-grand-total .batch-grand-row td{background:#20375b!important;color:#fff!important;font-size:17px}@media print{.batch-grand-total{break-before:page;page-break-before:always;break-inside:avoid}.batch-grand-total .batch-grand-row th,.batch-grand-total .batch-grand-row td{print-color-adjust:exact;-webkit-print-color-adjust:exact}}</style><style id="impressao-bimfire-2026">
+/* Identidade visual única para os orçamentos e o resumo, inclusive no PDF. */
+.batch-grand-total{margin:18px 0 10px;padding:0;border:1px solid #bb0b0b;color:#282122;background:#fff;overflow:hidden;border-radius:0}
+.batch-summary-bar{background:#bb0b0b;color:#fff;font-weight:750;font-size:15px;padding:13px 16px;letter-spacing:.1px}
+.batch-summary-body{padding:18px 16px 20px}
+.batch-summary-numbers{font-size:15px;font-weight:750;color:#991010;margin:0 0 8px}
+.batch-grand-total p{font-size:12px;color:#59494b;margin:5px 0 12px}
+.batch-grand-total table{width:100%;border-collapse:collapse;margin-top:15px}
+.batch-grand-total th,.batch-grand-total td{background:#fff!important;color:#282122!important;border:1px solid #ead0d0;padding:12px;font-size:13px}
+.batch-grand-total .batch-grand-row th,.batch-grand-total .batch-grand-row td{background:#bb0b0b!important;color:#fff!important;font-size:16px;font-weight:750}
+/* Mantém tabela legível e deixa os orçamentos mais proporcionais à folha. */
+.quote-layout.batch-layout{width:100%;max-width:190mm;margin:0 auto}
+.batch-layout .quote-box{margin:0;border:1px solid #e5baba;border-radius:0;box-shadow:none}
+.batch-layout .quote-title,.batch-layout .quote-total{background:#bb0b0b!important;color:#fff!important}
+.batch-layout .quote-title{font-size:14px;padding:12px 14px}
+.batch-layout .quote-head{padding:13px 14px;line-height:1.5;background:white!important;color:#282122!important}
+.batch-layout .quote-head b{font-size:12px}
+.batch-layout .quote-head small{font-size:11px;line-height:1.5;color:#675557!important}
+.batch-layout .quote-box table{table-layout:auto;width:100%;border-collapse:collapse;font-size:12px}
+.batch-layout .quote-box table th{background:#bb0b0b!important;color:#fff!important;padding:10px 9px}
+.batch-layout .quote-box table td{padding:12px 9px;vertical-align:middle;overflow-wrap:anywhere}
+.batch-layout .quote-box .quote-total{font-size:13px;padding:11px 14px}
+.batch-layout .batch-sheet{margin:0 0 18px}
+@media print{
+ @page{size:A4 portrait;margin:13mm 12mm 14mm}
+ html,body{margin:0!important;padding:0!important}
+ body.quote-print #printQuote{width:100%!important;margin:0!important;padding:0!important}
+ body.quote-print .batch-layout{width:100%;max-width:none}
+ /* Orçamentos curtos podem compartilhar uma folha; não cortar um orçamento entre páginas. */
+ body.quote-print .batch-layout .batch-sheet,
+ body.quote-print .batch-layout .batch-ata+.batch-sheet{break-before:auto!important;page-break-before:auto!important;break-inside:avoid!important;page-break-inside:avoid!important}
+ body.quote-print .batch-layout .quote-box{break-inside:avoid!important;page-break-inside:avoid!important}
+ body.quote-print .batch-layout .quote-head{background:#fff!important}
+ body.quote-print .batch-grand-total{break-before:page;page-break-before:always;break-inside:avoid;page-break-inside:avoid;margin:0}
+ body.quote-print .batch-summary-bar,body.quote-print .batch-grand-row th,body.quote-print .batch-grand-row td,
+ body.quote-print .quote-title,body.quote-print .quote-total,body.quote-print .quote-box th{
+  -webkit-print-color-adjust:exact!important;print-color-adjust:exact!important;
+ }
+}
+</style><style id="bimfire-print-final">
+/* Vermelho fechado exclusivo dos documentos impressos */
+:root{--print-red:#861d23}
+@media print{
+ body.quote-print .batch-layout .quote-title,body.quote-print .batch-layout .quote-total,
+ body.quote-print .batch-layout .quote-box th,
+ body.quote-print .batch-layout .batch-summary-bar,
+ body.quote-print .batch-layout .batch-grand-row th,
+ body.quote-print .batch-layout .batch-grand-row td,
+ body.quote-print #printQuote:not(:has(.batch-layout)) .quote-title,
+ body.quote-print #printQuote:not(:has(.batch-layout)) .quote-total,
+ body.quote-print #printQuote:not(:has(.batch-layout)) .quote-box th{
+   background:#861d23!important;color:white!important;print-color-adjust:exact!important;-webkit-print-color-adjust:exact!important;
+ }
+ body.quote-print .batch-layout .batch-grand-total{border-color:#861d23!important}
+ body.quote-print .batch-layout .batch-summary-numbers{color:#861d23!important}
+ body.quote-print .batch-layout .batch-sheet{margin-bottom:29px!important}
+ body.quote-print .batch-layout .batch-sheet .quote-box{border-color:#c5a6a8!important}
+ body.quote-print .batch-layout .quote-title{padding:13px 14px!important}
+ body.quote-print .batch-layout .quote-head{padding:15px 14px!important}
+ body.quote-print .batch-layout .quote-total{padding:12px 14px!important}
+ body.quote-print .bim-print-footer{position:fixed;bottom:0;left:0;right:0;text-align:center;font-size:9px;color:#5e4648;padding:3px 0 0;background:white;z-index:2}
+ @page{size:A4 portrait;margin:13mm 12mm 20mm}
+}
+</style><style>.manual-refresh{display:flex;justify-content:flex-end;margin:0 0 10px}.manual-refresh button{font-weight:650;min-width:105px}@media print{.manual-refresh{display:none!important}}</style></head>
+<body><header id="systemHeader" hidden><div class="brandbar"><div class="brand-copy"><h1>Licitação de extintores · Arapongas</h1><p>Arapongas · Ata 448/2026 · Pregão 039/2026 · BZ Engenharia · histórico importado das planilhas</p></div><div class="head-tools"><span id="profileLabel" class="profile-label"></span><button id="themeToggle" type="button">Tema escuro</button><button id="manageProfiles" type="button">← Gestão de Projetos</button><button id="logoutProfile" type="button">Sair</button></div></div><nav id="tabs"></nav></header><main id="app" hidden></main><div id="toast"></div>
+<script>
+'use strict';
+// Os dados vêm do Gestão de Projetos (Supabase) pela ponte no fim do arquivo.
+let LIC_ROWS={},LIC_REG=[],LIC_CAN={editar:false,admin:false},LIC_USER='',LIC_MOTIVO=null;
+const BASE_KEY='arapongas448_unificado_v2'; let STORAGE_KEY=BASE_KEY,activeLic='arapongas';
+const BASE_C=[['1','Extintor PQS ABC 4kg novo',101,300],['3','Extintor CO₂ 4kg novo',400,100],['4','Extintor CO₂ 6kg novo',450.2,100],['5','Extintor veicular PQS 1kg novo',80,100],['8','Recarga PQS BC 4kg',20,200],['9','Recarga PQS BC 6kg',30,100],['10','Recarga CO₂ 4kg',73,50],['12','Recarga AP 10L',20,300],['13','Recarga PQS ABC 4kg',23.75,300],['14','Recarga PQS ABC 6kg',42,150],['15','Recarga veicular PQS 2kg',29,50]];
+const BASE_SEC=['EDUCAÇÃO','SAÚDE','SECLE','SEMAD','SEMAS','SESAN'];
+let C=BASE_C, SEC=BASE_SEC; let S, tab='resumo', query='', secFilter='TODAS', selectedEmp='TODOS';
+let quoteQuery='',quoteSec='TODAS',empStatusFilter='TODOS',nfStatusFilter='TODOS';
+let categoryOrder={emp:0,nf:0,orc:0};
+function categorySort(kind,rows,key){const direction=categoryOrder[kind];return direction?[...rows].sort((a,b)=>direction*String(key(a)).localeCompare(String(key(b)),'pt-BR',{sensitivity:'base'})):rows;}
+function sortCategoryButton(kind,label){const d=categoryOrder[kind];return `<button type="button" class="category-sort" data-category-sort="${kind}" title="Ordenar por ${label}" aria-label="Ordenar por ${label}">${label} ${d===1?'▲':d===-1?'▼':'↕'}</button>`;}
+
+const filterNorm=v=>String(v??'').normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase().trim();
+function quoteMatches(o){return (quoteSec==='TODAS'||o.secretaria===quoteSec)&&filterNorm([o.numero,o.edificacao,o.secretaria,o.obs,...(o.itens||[]).map(x=>itemDef(x.c).nome)].join(' ')).includes(filterNorm(quoteQuery));}
+function statusBar(id,value,values){return `<label>Status <select id="${id}"><option value="TODOS">Todos os status</option>${opts([...new Set(values)].filter(Boolean),value)}</select></label>`;}
+function quoteFilters(){return `<div class="toolbar"><input type="search" id="quoteSearch" placeholder="Buscar orçamento, edificação ou item..." value="${esc(quoteQuery)}"><select id="quoteSec"><option value="TODAS">Todas as secretarias</option>${opts([...new Set([...SEC,...S.orcamentos.map(o=>o.secretaria).filter(Boolean)])],quoteSec)}</select><span class="hint">${S.orcamentos.filter(quoteMatches).length} de ${S.orcamentos.length} orçamento(s)</span></div>`;}
+function applyQuoteFilters(){for(const o of batchSelected)if(!quoteMatches(o))batchSelected.delete(o);refresh();}
+function load(){const x=LIC_ROWS[activeLic]?.dados;if(x&&Array.isArray(x.emp)&&Array.isArray(x.pendentes))return structuredClone(x);return emptyLic()}
+S=load();
+let activitySnapshot=JSON.stringify(S);
+let activeProfile=null, agendaMonth="all";
+function persist(){
+ try{
+  if(!LIC_CAN.editar){if(JSON.stringify(S)!==activitySnapshot){S=JSON.parse(activitySnapshot);toast('Somente leitura: seu perfil não salva alterações.');}return}
+  if(typeof recordActivities==='function')recordActivities(JSON.parse(activitySnapshot),S);
+  if(activeProfile){const oldIds=new Set((JSON.parse(activitySnapshot).atividades||[]).map(a=>a.id));for(const a of S.atividades||[])if(!oldIds.has(a.id)&&!a.actor)a.actor=activeProfile;}
+  const mudou=JSON.stringify(S)!==activitySnapshot||LIC_MOTIVO;
+  activitySnapshot=JSON.stringify(S);
+  if(mudou)licEnviar('salvar',{id:activeLic,dados:S,motivo:LIC_MOTIVO});LIC_MOTIVO=null;
+ }catch(e){alert('Falha ao salvar: '+e.message)}
+}
+function toast(msg){const t=document.getElementById('toast');t.textContent=msg;t.style.display='block';setTimeout(()=>t.style.display='none',2400)}
+function esc(x){return String(x??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]))}
+function money(v){return (Number(v)||0).toLocaleString('pt-BR',{style:'currency',currency:'BRL'})}
+function dt(s){return s?/^\d{4}-\d{2}-\d{2}$/.test(s)?s.split('-').reverse().join('/'):esc(s):'—'}
+const sum=a=>a.reduce((v,x)=>v+(Number(x)||0),0);
+function catalog(c){const x=C.find(v=>v[0]===String(c));return x?{desc:x[1],price:x[2],contract:x[3]}:{desc:'Item '+c,price:0,contract:0}}
+const totalItems=it=>sum((it||[]).map(i=>(+i.q||0)*catalog(i.c).price));
+const officialTotal=e=>e.vemp??totalItems((e.edif||[]).flatMap(d=>d.itens||[]));
+function invoiceTotal(e){return e.nfValor!=null?+e.nfValor:officialTotal(e)}
+function invoiceStatus(e){if(e.financeEdited)return e.rec?'RECEBIDA':(e.nf||e.emi)?'PENDENTE':'SEM NFCe';return e.statusOriginal|| (e.rec?'RECEBIDA':e.nf?'PENDENTE':'SEM NFCe')}
+function statusD(d){
+ // Status históricos permanecem iguais até o usuário modificar os quantitativos.
+ if(!d.statusAuto && d.statusOriginal)return d.statusOriginal;
+ const itens=d.itens||[];
+ if(!itens.length || !d.dataEnt)return 'A DEFINIR';
+ if(itens.some(i=>i.e!==null && i.e!==undefined && i.e!=='' && Number(i.e)!==Number(i.q)))return 'INDEFERIMENTO';
+ if(itens.some(i=>i.e===null || i.e===undefined || i.e===''))return 'A DEFINIR';
+ return 'CONFERE';
+}
+function statusEmp(e){const ds=e.edif||[];if(!ds.length)return 'A DEFINIR';const estados=ds.map(statusD);return estados.includes('INDEFERIMENTO')?'INDEFERIMENTO':estados.every(x=>x==='CONFERE')?'CONFERE':'A DEFINIR'}
+function badge(s){const x=String(s||'A DEFINIR').toUpperCase();let c=/INDEFER|DIVERG|CANCEL/.test(x)?'err':/CONFERE|RECEBIDA|CONCLUÍ|PAGO/.test(x)?'ok':/PENDENTE|A DEFINIR|SEM/.test(x)?'warn':'neutral';return `<span class="badge ${c}">${esc(s||'A DEFINIR')}</span>`}
+function field(l,id,v,type='text',extra=''){return `<label class="field"><span>${esc(l)}</span><input type="${type}" value="${esc(v??'')}" data-p="${esc(id)}" ${extra}></label>`}
+function txt(l,id,v){return `<label class="field wide"><span>${esc(l)}</span><textarea data-p="${esc(id)}">${esc(v??'')}</textarea></label>`}
+function opts(items,current){return items.map(x=>`<option value="${esc(x)}"${String(x)===String(current)?' selected':''}>${esc(x)}</option>`).join('')}
+function selectField(l,p,v,items){return `<label class="field"><span>${esc(l)}</span><select data-p="${esc(p)}">${opts(items,v)}</select></label>`}
+function eid(i){return `emp.${i}`}
+function applyPath(path,val,number=false){const ks=path.split('.');let node=S;for(const k of ks.slice(0,-1))node=node[k];node[ks.at(-1)]=number?(val===''?null:+val):val;
+ if(/^emp\.\d+\.(nf|emi|rec|env)$/.test(path))S.emp[+ks[1]].financeEdited=true;
+ persist()}
+function refresh(){if(tab==='emp'&&typeof captureEmpView==='function')captureEmpView();applyLicCatalog();syncLicHeader();if(typeof captureDocPanels==='function')captureDocPanels();if(tab==='ent')tab='emp';if(typeof initV3==='function')initV3();document.getElementById('tabs').innerHTML=[['lic','Licitações'],['resumo','Visão geral'],['orc','Orçamentos'],['emp','Empenhos e separações'],['saldo','Saldo da ata'],['nf','NFCe e recebimentos'],['pend','Sem empenho vinculado'],['cat','Itens da ata'],['docs','Documentos'],['backup','Backup e dados']].map(x=>`<button class="${tab===x[0]?'active':''}" data-tab="${x[0]}">${x[1]}</button>`).join('');document.getElementById('app').innerHTML=({lic:licPage,resumo:overview,orc:orcamentos,emp:empenhos,saldo:saldo,nf:invoices,pend:pending,cat:items,docs:documentsPage,backup:backup})[tab]();if(tab==='docs')filterDocuments();if(tab==='orc'){syncQuoteExpansion();batchSync();}document.getElementById('app').insertAdjacentHTML('afterbegin',`<div class="manual-refresh"><button type="button" class="btn alt sm" data-manual-refresh title="Salvar alterações e atualizar os dados exibidos nesta aba">↻ Atualizar</button></div>`);}
+const numberE=()=>S.emp.length;
+function allD(){return S.emp.flatMap((e,i)=>(e.edif||[]).map((d,j)=>({e,i,d,j})));}
+function filters(){return `<div class="toolbar"><input type="search" id="search" placeholder="Buscar empenho, escola, NFCe, observação..." value="${esc(query)}"><select id="secFilter"><option value="TODAS">Todas as secretarias</option>${opts(SEC,secFilter)}</select></div>`}
+function hits(e,i){return (secFilter==='TODAS'||e.sec===secFilter) && (!query||[e.num,e.sec,e.historico,e.observacoes,e.nf,e.desc,...(e.edif||[]).flatMap(d=>[d.nome,d.grupo,d.observacoes,d.nfOrigem])].join(' ').toLowerCase().includes(query.toLowerCase()))}
+function summaryStats(){const invoices=S.emp.filter(e=>!!e.nfValor||!!e.valor||!!e.emi),paid=invoices.filter(e=>invoiceStatus(e).toUpperCase()==='RECEBIDA');const blocks=allD();return `<div class="stats"><div class="stat"><b>${S.emp.length}</b><span>Empenhos cadastrados</span></div><div class="stat"><b>${blocks.length}</b><span>Separações por edificação</span></div><div class="stat"><b>${S.pendentes.length}</b><span>Edificações sem empenho associado</span></div><div class="stat"><b>${invoices.length}</b><span>NFCe vinculadas</span></div><div class="stat"><b>${money(sum(invoices.map(e=>invoiceTotal(e))))}</b><span>Total das NFCe da planilha</span></div><div class="stat"><b>${money(sum(paid.map(e=>invoiceTotal(e))))}</b><span>Recebido na planilha</span></div></div>`}
+function safePositive(n){return Math.max(0,Number(n)||0)}
+function financialDashboard(){
+ let committed=0,issued=0,received=0,issuedCount=0,receivedCount=0;
+ for(const e of S.emp){
+  const official=safePositive(officialTotal(e));committed+=official;
+  const alreadyIssued=!!(e.nf||e.emi)||(e.statusOriginal&&/^(RECEBIDA|PENDENTE)$/i.test(e.statusOriginal)&&e.nfValor!=null);
+  if(!alreadyIssued)continue;
+  issuedCount++;
+  const amount=safePositive(invoiceTotal(e));issued+=amount;
+  if(invoiceStatus(e).toUpperCase()==='RECEBIDA') {received+=amount;receivedCount++;}
+ }
+ const waiting=safePositive(issued-received),unissued=safePositive(committed-issued);
+ // Não somar valor excedente à ata como 'a emitir' negativo.
+ const total=Math.max(committed,issued,received),percent=x=>total?100*x/total:0;
+ return {committed,issued,received,waiting,unissued,issuedCount,receivedCount,total,percent};
+}
+function recordActivities(before,after){
+ if(!Array.isArray(after.atividades))after.atividades=Array.isArray(before.atividades)?before.atividades.slice():[];
+ const add=(type,message,detail='')=>after.atividades.unshift({id:'evt-'+Date.now()+'-'+Math.random().toString(36).slice(2,8),at:new Date().toISOString(),type,message,detail});
+ const previous=new Map((before.emp||[]).filter(e=>e.num).map(e=>[String(e.num),e]));
+ for(const e of after.emp||[]){
+  if(!e.num)continue;
+  const old=previous.get(String(e.num));
+  if(!old){add('empenho','Empenho '+e.num+' cadastrado',e.sec||'');continue;}
+  const statusBefore=statusEmp(old),statusAfter=statusEmp(e);
+  if(statusBefore!==statusAfter)add('status','Status do empenho '+e.num+' alterado para '+statusAfter,'Anterior: '+statusBefore);
+  if(statusBefore!=='CONFERE' && statusAfter==='CONFERE' && (e.edif||[]).length && (e.edif||[]).every(d=>!!d.dataEnt))add('entrega','Empenho '+e.num+' entregue','Todas as separações conferidas');
+  const oldSplits=new Map((old.edif||[]).filter(d=>d.nome).map(d=>[String(d.nome),d]));
+  for(const d of e.edif||[]){
+   if(!d.nome)continue;
+   const prev=oldSplits.get(String(d.nome));
+   if(!prev)continue;
+   const sb=statusD(prev),sa=statusD(d);
+   if(sb!==sa)add('separacao','Separação '+d.nome+' do empenho '+e.num+': '+sa,'Anterior: '+sb);
+   if(d.dataEnt && d.dataEnt!==prev.dataEnt)add('entrega','Entrega registrada: '+d.nome+' · empenho '+e.num,'Data de entrega: '+dt(d.dataEnt));
+  }
+  if(old.nf!==e.nf && e.nf)add('nota','Nota fiscal nº '+e.nf+' vinculada ao empenho '+e.num);
+  if(!old.emi&&e.emi)add('nota','Nota fiscal '+(e.nf||'do empenho '+e.num)+' emitida','Emissão em '+dt(e.emi));
+  const oldFin=invoiceStatus(old),newFin=invoiceStatus(e);
+  if(oldFin!==newFin)add('financeiro','Nota fiscal nº '+(e.nf||'não informada')+' com status alterado para '+newFin,'Empenho '+e.num+' · anterior: '+oldFin);
+  else if(old.rec!==e.rec&&e.rec)add('financeiro','Recebimento da NFCe '+(e.nf||'não informada')+' registrado','Empenho '+e.num+' · '+dt(e.rec));
+ }
+
+ // Fluxo de levantamentos: eventos que não passam por after.emp.
+ const quoteKey=o=>String(o.flowId||'').trim()||[o.numero,o.edificacao,o.secretaria].map(x=>String(x||'').trim().toLowerCase()).join('|');
+ const quoteName=o=>`Orçamento nº ${o.numero||'não informado'} · ${o.edificacao||'edificação não informada'}`;
+ const quotesBefore=new Map((before.orcamentos||[]).map(o=>[quoteKey(o),o]));
+ for(const o of after.orcamentos||[]){
+  if(!o.numero&&!o.edificacao)continue;
+  const old=quotesBefore.get(quoteKey(o)) || (before.orcamentos||[]).find(prev=>String(prev.numero||'').trim()===String(o.numero||'').trim() && String(prev.edificacao||'').trim().toLowerCase()===String(o.edificacao||'').trim().toLowerCase());
+  if(!old){add('orcamento',quoteName(o)+' cadastrado',o.secretaria||'');continue;}
+  const changed=JSON.stringify((old.itens||[]).map(x=>[x.c,x.q,x.p]))!==JSON.stringify((o.itens||[]).map(x=>[x.c,x.q,x.p]));
+  if(changed)add('orcamento',quoteName(o)+' atualizado','Itens e quantidades do levantamento alterados');
+ }
+ const pendingKey=d=>String(d.flowId||'').trim()||[d.orc,d.nome,d.secretaria].map(x=>String(x||'').trim().toLowerCase()).join('|');
+ const beforePending=new Map((before.pendentes||[]).map(d=>[pendingKey(d),d]));
+ const afterPending=new Map((after.pendentes||[]).map(d=>[pendingKey(d),d]));
+ for(const [id,d] of afterPending){
+  const old=beforePending.get(id);
+  const label=`Orçamento nº ${d.orc||'não informado'} · ${d.nome||'edificação não informada'}`;
+  if(!old){add('orcamento',label+' finalizado e enviado para Sem empenho vinculado',d.secretaria||'');continue;}
+  const oldItems=JSON.stringify((old.itens||[]).map(x=>[x.c,x.q,x.p]));
+  const newItems=JSON.stringify((d.itens||[]).map(x=>[x.c,x.q,x.p]));
+  if(oldItems!==newItems)add('orcamento',label+' atualizado em Sem empenho vinculado','Quantidades ou itens alterados');
+ }
+ const formerFlowIds=new Set((before.pendentes||[]).map(d=>d.flowId).filter(Boolean));
+ for(const e of after.emp||[]){
+  const prior=(before.emp||[]).find(x=>x.num&&x.num===e.num);
+  const oldFlows=new Set((prior?.edif||[]).map(d=>d.flowId).filter(Boolean));
+  for(const d of e.edif||[]){
+   if(d.flowId&&formerFlowIds.has(d.flowId)&&!oldFlows.has(d.flowId)&&!afterPending.has(d.flowId)){
+    add('empenho',`Orçamento nº ${d.orc||'não informado'} · ${d.nome||'edificação não informada'} vinculado ao empenho ${e.num||'não informado'}`,e.sec||'');
+   }
+  }
+ }
+ if(after.atividades.length>1500)after.atividades.length=1500;
+}
+function feedSymbol(kind){return ({empenho:'📄',status:'✓',separacao:'▤',entrega:'📦',nota:'▣',financeiro:'R$'})[kind]||'•'}
+function formatEventDate(s){const d=new Date(s);return Number.isNaN(d.getTime())?'—':d.toLocaleString('pt-BR',{dateStyle:'short',timeStyle:'short'});}
+function eventMonth(at){const d=new Date(at);return Number.isNaN(+d)?'':d.getFullYear()+'-'+String(d.getMonth()+1).padStart(2,'0');}
+function monthLabel(m){const [y,n]=m.split('-').map(Number);return new Date(y,n-1,1).toLocaleDateString('pt-BR',{month:'long',year:'numeric'});}
+function feedPanel(){
+ const all=Array.isArray(S.atividades)?S.atividades:[];
+ const months=[...new Set([eventMonth(new Date()),...all.map(x=>eventMonth(x.at)),...(agendaMonth==='all'?[]:[agendaMonth])].filter(Boolean))].sort().reverse();
+ const ev=all.filter(x=>agendaMonth==='all'||eventMonth(x.at)===agendaMonth).slice().sort((a,b)=>new Date(b.at)-new Date(a.at));
+ return `<section class="panel dashboard-panel"><div class="dashboard-heading"><h3 style="margin:0">Agenda de atividades</h3><span class="hint">${ev.length} de ${all.length} registro(s)</span></div><div class="feed-filter"><label for="agendaMonth">Mês:</label><select id="agendaMonth"><option value="all" ${agendaMonth==='all'?'selected':''}>Todos os meses</option>${months.map(m=>`<option value="${esc(m)}" ${m===agendaMonth?'selected':''}>${esc(monthLabel(m))}</option>`).join('')}</select></div><p class="hint">Filtro exclusivo da agenda. Os indicadores financeiros continuam mostrando o total da licitação.</p>${ev.length?`<ol class="feed-list">${ev.map(x=>`<li class="feed-item"><span class="feed-symbol">${feedSymbol(x.type)}</span><div class="feed-main"><strong>${esc(x.message)}</strong>${x.detail?`<div class="small">${esc(x.detail)}</div>`:''}${x.actor?`<div class="small">Perfil: ${esc(x.actor)}</div>`:''}</div><time class="feed-time">${esc(formatEventDate(x.at))}</time></li>`).join('')}</ol>`:'<div class="feed-blank">Nenhuma atividade registrada neste período.</div>'}</section>`;
+}
+function financePanels(){
+ const a=financialDashboard(),p=a.percent,receivedP=p(a.received),waitingP=p(a.waiting),unissuedP=p(a.unissued);
+ const pct=a.committed?Math.min(100,100*a.received/a.committed):0;
+ return `<div class="money-cards"><div class="money-card received"><span class="caption">Recebido</span><div class="amount">${money(a.received)}</div><span class="hint">${a.receivedCount} NF(s) recebida(s)</span></div><div class="money-card pending"><span class="caption">Nota emitida · falta receber</span><div class="amount">${money(a.waiting)}</div><span class="hint">Valores emitidos ainda pendentes</span></div><div class="money-card unissued"><span class="caption">Falta emitir nota fiscal</span><div class="amount">${money(a.unissued)}</div><span class="hint">Empenhado ainda não faturado</span></div></div>
+ <section class="panel dashboard-panel"><h3>Distribuição financeira dos empenhos</h3><div class="finance-track" role="img" aria-label="Distribuição financeira entre recebido, a receber e a emitir"><span style="width:${receivedP.toFixed(3)}%;background:#1b8c63"></span><span style="width:${waitingP.toFixed(3)}%;background:#bd7b30"></span><span style="width:${unissuedP.toFixed(3)}%;background:#bb0b0b"></span></div><div class="legend-line"><span class="legend-dot" style="background:#1b8c63"></span>Recebido<strong>${money(a.received)}</strong></div><div class="legend-line"><span class="legend-dot" style="background:#bd7b30"></span>Emitido, a receber<strong>${money(a.waiting)}</strong></div><div class="legend-line"><span class="legend-dot" style="background:#bb0b0b"></span>Não emitido<strong>${money(a.unissued)}</strong></div><p class="hint">Total oficial empenhado: <b>${money(a.committed)}</b> · Total das notas emitidas: <b>${money(a.issued)}</b>.</p></section>
+ <section class="panel dashboard-panel"><h3>Progresso dos recebimentos</h3><div class="finance-mini"><div class="donut" style="background:conic-gradient(#1b8c63 ${pct.toFixed(3)}%,#e9d8dd ${pct.toFixed(3)}% 100%)"><div>${pct.toFixed(1).replace('.',',')}%<small>do empenhado</small></div></div><div><div style="font-size:24px;font-weight:800;color:#bb0b0b">${money(a.received)}</div><p class="hint" style="margin:4px 0">Recebido de ${money(a.committed)} empenhados.</p><p class="hint">${a.issuedCount} nota(s) emitida(s); ${a.receivedCount} recebida(s).</p></div></div></section>
+ <p class="hint">Critério: a emitir = total oficial empenhado menos notas emitidas; a receber = notas emitidas menos recebidas. Valores são atualizados automaticamente e respeitam os registros financeiros existentes.</p>`;
+}
+function overview(){
+ return `<div class="dashboard-heading"><h2>Visão geral · financeiro e atividades</h2><span class="hint">Ata ${esc(currentMeta().ata||'—')} · dados compartilhados da equipe</span></div>${summaryStats()}<div class="dashboard-cols"><div>${financePanels()}</div><div>${feedPanel()}</div></div><section class="panel"><h3 style="margin-top:0">Acesso rápido</h3><div class="stack"><button class="btn" data-go="emp">Empenhos e separações</button><button class="btn alt" data-go="nf">NFCe e recebimentos</button><button class="btn alt" data-go="orc">Orçamentos</button></div></section>`;
+}
+function empSelector(){return `<select id="selectedEmp"><option value="TODOS">Todos os empenhos</option>${S.emp.map(e=>`<option value="${esc(e.num)}" ${e.num===selectedEmp?'selected':''}>${esc(e.num)} · ${esc(e.sec)}</option>`).join('')}</select>`}
+// Atualiza o estado das setas das separações somente enquanto a aba está ativa.
+document.addEventListener('toggle',event=>{
+ const node=event.target;
+ if(!(node instanceof HTMLDetailsElement)||!node.isConnected||!node.matches('details.subpanel[data-split-index]'))return;
+ const parent=node.closest('details.split[data-emp-index]');
+ if(!parent)return;
+ const e=S.emp[Number(parent.dataset.empIndex)];
+ const d=e?.edif?.[Number(node.dataset.splitIndex)];
+ if(!d)return;
+ if(parent.open&&node.open){openEmpCards.add(e);openSplitCards.add(d)}
+ else openSplitCards.delete(d);
+},true);
+function empenhos(){let out=`<div class="toolbar"><button class="btn" data-act="newEmp">+ Novo empenho</button></div>`+filters()+`<div class="toolbar">${statusBar("empStatusFilter",empStatusFilter,["CONFERE","INDEFERIMENTO","A DEFINIR"])}${sortCategoryButton("emp","Ordenar por status")}${empSelector()}<span class="muted">Abra um empenho e edite suas separações individualmente.</span></div>`;
+categorySort("emp",S.emp.map((e,i)=>({e,i})),r=>statusEmp(r.e)).forEach(({e,i})=>{if(!hits(e,i)||(selectedEmp!=='TODOS'&&e.num!==selectedEmp)||(empStatusFilter!=='TODOS'&&statusEmp(e)!==empStatusFilter))return;const k=eid(i),parts=e.edif||[];const statuses=parts.filter(d=>statusD(d)==='INDEFERIMENTO').length;out+=`<details class="split" ${e.newOpen?'open':''}><summary><strong>${esc(e.num||'Empenho novo')}</strong> <span class="muted">${esc(e.sec)} · ${parts.length} separações · ${money(officialTotal(e))}</span>${statuses?badge(statuses+' separação(ões) com indeferimento'):''}${e.nfOrigem?`<span class="muted">NFCe ${esc(e.nfOrigem)}</span>`:''}</summary><div class="inside"><div class="fields">${field('Número do empenho',k+'.num',e.num)}${selectField('Secretaria',k+'.sec',e.sec,SEC)}${field('Data do empenho',k+'.data',e.data,'date')}${field('Valor oficial empenhado (R$)',k+'.vemp',e.vemp,'number','step="0.01"')}${field('Número NFCe do controle financeiro',k+'.nf',e.nf||'')}${txt('Observações gerais deste empenho',k+'.observacoes',e.observacoes)}${e.historico?`<div class="field wide"><span>Histórico do documento</span><div class="note">${esc(e.historico)}</div></div>`:''}</div><div class="subhead"><h3 class="section-title">Separações deste empenho</h3><button class="btn sm" data-act="newSplit" data-i="${i}">+ Nova separação</button></div><p class="hint">Cada edificação tem itens, entrega, status e observações independentes. As notas já existentes no controle de entrega permanecem com seu respectivo número.</p>`;
+parts.forEach((d,j)=>{const p=k+'.edif.'+j;out+=`<div class="subpanel"><div class="subhead"><h3>${j+1}. ${esc(d.nome||'Nova edificação')}</h3>${badge(statusD(d))}</div><div class="fields">${field('Edificação / separação',p+'.nome',d.nome)}${field('Identificação da separação (opcional)',p+'.grupo',d.grupo)}${field('Orçamento nº',p+'.orc',d.orc)}${field('Data da entrega',p+'.dataEnt',d.dataEnt,'date')}${field('NFCe desta separação',p+'.nfOrigem',d.nfOrigem||e.nf||'')}${selectField('Status da separação',p+'.statusManual',d.statusManual||'', ['', 'CONFERE','INDEFERIMENTO','A DEFINIR','EM EXECUÇÃO','CONCLUÍDO'])}${txt('Observações específicas desta separação',p+'.observacoes',d.observacoes)}${field('Recibo / protocolo (referência)',p+'.recibo',d.recibo)}</div><div class="gridtable"><table><thead><tr><th>Item da ata</th><th class="num">Previsto</th><th class="num">Entregue</th><th class="num">Valor previsto</th><th class="hideprint"></th></tr></thead><tbody>${(d.itens||[]).map((x,z)=>`<tr><td><select data-p="${p}.itens.${z}.c">${C.map(c=>`<option value="${c[0]}"${c[0]===String(x.c)?' selected':''}>${c[0]} · ${esc(c[1])}</option>`).join('')}${!C.some(c=>c[0]===String(x.c))?`<option selected value="${esc(x.c)}">${esc(x.c)} · Outro item</option>`:''}</select></td><td class="num"><input type="number" min="0" data-num="1" data-p="${p}.itens.${z}.q" value="${esc(x.q??'')}"></td><td class="num"><input type="number" min="0" data-num="1" data-p="${p}.itens.${z}.e" placeholder="—" value="${esc(x.e??'')}"></td><td class="num">${money((+x.q||0)*catalog(x.c).price)}</td><td class="hideprint"><button class="btn ghost sm" data-act="delItem" data-i="${i}" data-j="${j}" data-z="${z}">Excluir</button></td></tr>`).join('')}</tbody></table></div>${d.linhaOrigem?`<details class="hideprint"><summary class="muted">Ver transcrição original da planilha · linha ${d.linhaOrigem}</summary><div class="note"><b>Previsto:</b> ${esc(d.previstoOriginal)}<br><b>Entregue:</b> ${esc(d.entregueOriginal)}<br><b>NF:</b> ${esc(d.nfOrigem)} · <b>Status:</b> ${esc(d.statusOriginal)}</div></details>`:''}<div class="toolbar hideprint"><button class="btn alt sm" data-act="newItem" data-i="${i}" data-j="${j}">+ Item</button><button class="btn ghost sm" data-act="delSplit" data-i="${i}" data-j="${j}">Excluir separação</button></div></div>`});
+out+=`<div class="toolbar hideprint"><button class="btn alt sm" data-act="newSplit" data-i="${i}">+ Outra edificação</button><button class="btn ghost sm" data-act="delEmp" data-i="${i}">Excluir empenho</button></div></div></details>`});return out;}
+function entregas(){let rows=allD().filter(({e,i,d})=>hits(e,i)&&(!query||[e.num,d.nome,d.nfOrigem,d.previstoOriginal,d.entregueOriginal].join(' ').toLowerCase().includes(query.toLowerCase())));let p=filters()+`<div class="toolbar"><span class="muted">${rows.length} separações vinculadas. Previsto, entregue, NFCe e status importados sem alteração.</span><button class="btn alt sm" data-act="csvEnt">Exportar CSV</button></div><div class="gridtable"><table><thead><tr><th>Entrega</th><th>Instituição / separação</th><th>Empenho</th><th>Previsto (original)</th><th>Entregue (original)</th><th>Nº NFCe</th><th>Status</th><th>Observações</th></tr></thead><tbody>`;
+for(const {e,d,i,j} of rows){p+=`<tr><td>${dt(d.dataEnt)}</td><td><b>${esc(d.nome)}</b>${d.grupo?`<div class="muted">${esc(d.grupo)}</div>`:''}</td><td>${esc(e.num)}</td><td class="original">${esc(d.previstoOriginal??(d.itens||[]).map(x=>`${x.q} - ${catalog(x.c).desc}`).join('\n'))}</td><td class="original">${esc(d.entregueOriginal??(d.itens||[]).map(x=>`${x.e??'A DEFINIR'} - ${catalog(x.c).desc}`).join('\n'))}</td><td>${esc(d.nfOrigem||e.nf||'A DEFINIR')}</td><td>${badge(statusD(d))}</td><td>${esc(d.observacoes||'—')}</td></tr>`}return p+`</tbody></table></div>`}
+function saldo(){
+ const includePending=!!S.saldoIncluirPendentes;
+ const ajustes=S.saldoManual||{};
+ const totals={};for(const c of C)totals[c[0]]={n:0,del:0,pend:0};
+ for(const e of S.emp){
+  const list=(e.itensPdf&&e.itensPdf.length)?e.itensPdf:(e.edif||[]).flatMap(d=>d.itens||[]);
+  for(const x of list)if(totals[x.c])totals[x.c].n+=(+x.q||0);
+  for(const d of e.edif||[])for(const x of d.itens||[])if(totals[x.c]&&d.dataEnt)totals[x.c].del+=(x.e===null||x.e===undefined?+x.q||0:+x.e||0);
+ }
+ const linkedFlows=new Set(allD().map(({d})=>d.flowId).filter(Boolean));
+ let pendingWithoutItems=0;
+ for(const d of S.pendentes||[]){
+  if(d.flowId&&linkedFlows.has(d.flowId))continue;
+  if(!Array.isArray(d.itens)||!d.itens.length){pendingWithoutItems++;continue;}
+  for(const x of d.itens)if(totals[x.c])totals[x.c].pend+=(+x.q||0);
+ }
+ // Migra saldos absolutos das versões anteriores para ajustes aditivos.
+ // A conversão considera o cálculo atual no momento da migração.
+ let migrado=false;
+ for(const c of C){
+  const code=String(c[0]),old=ajustes[code];
+  if(!old||old.delta!==undefined||old.saldo===undefined)continue;
+  const v=totals[code],automatic=c[3]-(v.n+(includePending?v.pend:0));
+  if(Number.isFinite(Number(old.saldo))){ajustes[code]={delta:Math.round(Number(old.saldo)-automatic)};migrado=true;}
+ }
+ if(migrado){S.saldoManual=ajustes;persist();}
+ const rows=C.map(c=>{
+  const code=String(c[0]),v=totals[code],used=v.n+(includePending?v.pend:0),automatic=c[3]-used;
+  const delta=Number(ajustes[code]?.delta)||0;
+  const balance=automatic+delta;
+  const deltaLabel=delta>0?'+'+delta:String(delta);
+  return `<tr><td>${esc(code)}</td><td>${esc(c[1])}</td><td class="num">${c[3]}</td><td class="num">${v.n}</td><td class="num">${v.pend}</td><td class="num">${used}</td><td class="num">${v.del}</td><td class="num"><div class="saldo-stepper"><button type="button" class="saldo-step" data-saldo-adjust="${esc(code)}" data-step="-1" aria-label="Reduzir em uma unidade o saldo do item ${esc(code)}" title="Reduzir saldo em 1">−</button><span class="saldo-step-total" title="Ajuste acumulado">${deltaLabel}</span><button type="button" class="saldo-step" data-saldo-adjust="${esc(code)}" data-step="1" aria-label="Adicionar uma unidade ao saldo do item ${esc(code)}" title="Adicionar ao saldo em 1">+</button></div></td><td class="num"><b>${balance}</b></td><td>${badge(balance<0?'ESGOTADO':'DISPONÍVEL')}</td></tr>`;
+ }).join('');
+ return `<section class="panel"><h2>Saldo da ata ${esc(currentMeta().ata||'—')}</h2><div class="toolbar" style="align-items:center;gap:10px"><label class="saldo-toggle"><input type="checkbox" id="saldoIncluirPendentes" ${includePending?'checked':''}> Incluir itens sem empenho vinculado no cálculo do saldo</label><span class="muted">${includePending?'Empenhado + sem empenho':'Somente empenhado'}</span></div><p class="hint">O <b>saldo disponível</b> reúne o cálculo dos empenhos com os ajustes dos botões <b>+</b> e <b>−</b>. Cada clique altera uma unidade e o ajuste acumulado permanece salvo, mesmo quando novos empenhos forem vinculados. O valor entre os botões mostra o ajuste acumulado (por exemplo, −2 ou +3). Os itens e quantitativos dos empenhos não são modificados.</p>${pendingWithoutItems?`<p class="hint">${pendingWithoutItems} registro(s) históricos sem itens estruturados não entraram no cálculo de itens sem empenho.</p>`:''}<div class="gridtable"><table><tr><th>Item</th><th>Descrição</th><th class="num">Qtd. ata</th><th class="num">Empenhado</th><th class="num">Sem empenho</th><th class="num">Considerado</th><th class="num">Entregue</th><th class="num">Ajustar (+/−)</th><th class="num">Saldo disponível</th><th>Status</th></tr>${rows}</table></div></section>`;
+}
+document.addEventListener('change',e=>{
+ if(e.target.id==='saldoIncluirPendentes'){
+  S.saldoIncluirPendentes=e.target.checked;
+  persist();refresh();
+ }
+});
+document.addEventListener('click',e=>{
+ const btn=e.target.closest('[data-saldo-adjust]');
+ if(!btn)return;
+ e.preventDefault();
+ const code=String(btn.dataset.saldoAdjust),step=Number(btn.dataset.step);
+ if(!C.some(c=>String(c[0])===code)||![1,-1].includes(step))return;
+ S.saldoManual=S.saldoManual||{};
+ const next=(Number(S.saldoManual[code]?.delta)||0)+step;
+ if(next===0)delete S.saldoManual[code];
+ else S.saldoManual[code]={delta:next};
+ persist();refresh();
+});
+function invoiceDescription(e){if(e.desc!==null&&e.desc!==undefined)return e.desc;if(e.historico)return e.historico;const nomes=[...new Set((e.edif||[]).map(d=>String(d.nome||'').trim()).filter(Boolean))];return nomes.length?'Recarga/aquisição de extintores: '+nomes.join(', '):'';}
+function prazoPagamento(envio){
+ if(!/^\d{4}-\d{2}-\d{2}$/.test(envio||''))return '—';
+ const [ano,mes,dia]=envio.split('-').map(Number);
+ const data=new Date(Date.UTC(ano,mes-1,dia));
+ if(data.getUTCFullYear()!==ano||data.getUTCMonth()!==mes-1||data.getUTCDate()!==dia)return '—';
+ data.setUTCDate(data.getUTCDate()+15);
+ return String(data.getUTCDate()).padStart(2,'0')+'/'+String(data.getUTCMonth()+1).padStart(2,'0')+'/'+data.getUTCFullYear();
+}
+function numeroNFe(nf){
+ const digitos=String(nf||'').replace(/\D/g,'');
+ return digitos?Number(digitos):-1;
+}
+function invoices(){
+ let rows=S.emp.map((e,i)=>({e,i})).filter(({e,i})=>hits(e,i)&&(nfStatusFilter==='TODOS'||invoiceStatus(e)===nfStatusFilter));
+ // NFCe em ordem numérica decrescente (000.000.016 antes de 000.000.001).
+ // Empenhos sem NFCe aparecem ao final. Não modifica a numeração armazenada.
+ rows.sort((a,b)=>numeroNFe(b.e.nf)-numeroNFe(a.e.nf)||a.i-b.i);
+ let p=filters()+`<div class="toolbar">${statusBar("nfStatusFilter",nfStatusFilter,["RECEBIDA","PENDENTE","SEM NFCe",...S.emp.map(invoiceStatus)])}<span class="hint">${rows.length} registro(s)</span><a class="btn" href="https://waveerp.com.br/erp-viewria/" target="_blank" rel="noopener noreferrer" style="margin-left:auto;text-decoration:none">Emitir NFE ↗</a></div>`+`<p class="hint">Previsão de pagamento calculada automaticamente em 15 dias corridos após o envio. Notas fiscais ordenadas pelo número, do maior para o menor.</p><div class="gridtable"><table><thead><tr><th>Emissão</th><th>Empenho</th><th>NFCe</th><th>Descrição</th><th class="num">Valor (R$)</th><th>Status</th><th>Envio</th><th>Recebimento</th><th>Prev. pagamento</th></tr></thead><tbody>`;
+ for(const {e,i} of rows){
+  const k=eid(i);
+  p+=`<tr><td><input type="date" data-p="${k}.emi" value="${esc(e.emi||'')}"></td><td><b>${esc(e.num)}</b><div class="muted">${esc(e.sec)}</div></td><td><input class="one" style="width:115px" data-p="${k}.nf" value="${esc(e.nf||'')}"></td><td class="invoice-desc-cell"><textarea class="invoice-desc" rows="3" data-p="${k}.desc" aria-label="Descrição da nota fiscal do empenho ${esc(e.num)}" placeholder="Digite a descrição...">${esc(invoiceDescription(e))}</textarea></td><td class="num"><input type="number" step="0.01" style="width:105px" data-num="1" data-p="${k}.nfValor" value="${esc(e.nfValor??'')}"></td><td>${badge(invoiceStatus(e))}</td><td><input type="date" data-p="${k}.env" value="${esc(e.env||'')}"></td><td><input type="date" data-p="${k}.rec" value="${esc(e.rec||'')}"></td><td>${prazoPagamento(e.env)}${docButtons(k,"Nota fiscal")}</td></tr>`;
+ }
+ return p+`</tbody></table></div>`;
+}
+function compactPending(d, delivered){
+ const raw=delivered?d.entregueOriginal:d.previstoOriginal;
+ const lines=raw?String(raw).trim().split(/\r?\n|\s{2,}(?=\d+\s*[-–])/).map(t=>t.trim().replace(/\s{2,}/g,' ')).filter(Boolean):(d.itens||[]).filter(x=>!delivered||x.e!=null).map(x=>`${delivered?x.e:x.q} - ${itemDef(x.c).nome}`);
+ return lines.length?lines.map(t=>`<span class="compact-item">${esc(t)}</span>`).join(''):'A DEFINIR';
+}
+function pending(){let a=S.pendentes.map((d,ix)=>({d,ix})).filter(({d})=>!query||[d.nome,d.previstoOriginal,d.entregueOriginal,d.nfOrigem].join(' ').toLowerCase().includes(query.toLowerCase()));return `<section class="panel"><h2>Instituições ainda sem empenho associado</h2><p class="hint">Selecione várias edificações e associe todas ao mesmo empenho, ou escolha empenhos diferentes por linha e clique em <b>Vincular selecionadas</b>. O histórico de entrega, NFCe e status é mantido.</p><div class="toolbar"><input type="search" id="search" placeholder="Buscar instituição..." value="${esc(query)}"></div><div class="toolbar" style="padding:10px 0;gap:10px;flex-wrap:wrap"><label><input type="checkbox" id="bulkAllPending"> Selecionar todas as exibidas</label><select id="bulkEmpPending" style="min-width:220px"><option value="">Empenho para todas as selecionadas (opcional)</option>${S.emp.map((e,i)=>`<option value="${i}">${esc(e.num||'Sem número')} · ${esc(e.sec)}</option>`).join('')}</select><button class="btn sm" data-act="bulkLinkPending">Vincular selecionadas</button><span class="muted" id="bulkPendingCount">0 selecionadas</span></div><div class="gridtable"><table class="pending-table"><tr><th>Selecionar</th><th>Edificação</th><th>Itens previstos</th><th>Itens entregues</th><th>NFCe</th><th>Status</th><th>Empenho de destino</th></tr>${a.map(({d,ix})=>`<tr><td><input type="checkbox" class="bulkPendingRow" data-pending-idx="${ix}" aria-label="Selecionar ${esc(d.nome)}"></td><td><b>${esc(d.nome)}</b>${d.orc?`<div class="muted">Orç. ${esc(d.orc)}</div>`:``}</td><td class="original">${compactPending(d,false)}</td><td class="original">${compactPending(d,true)}</td><td>${esc(d.nfOrigem)}</td><td>${badge(d.statusOriginal)}</td><td><select class="bulkPendingTarget" data-pending-idx="${ix}" id="link_${ix}"><option value="">Escolher empenho</option>${S.emp.map((e,i)=>`<option value="${i}">${esc(e.num||'Sem número')} · ${esc(e.sec)}</option>`).join('')}</select><button class="btn alt sm" data-act="linkPending" data-i="${ix}">Vincular esta</button> <button class="btn ghost sm" data-cancel-pending="${ix}">Excluir</button></td></tr>`).join('')}</table></div></section>`}
+function items(){return `<section class="panel"><h2>Itens e preços — ata 448/2026</h2><div class="gridtable"><table><tr><th>Item</th><th>Descrição</th><th class="num">Preço unitário</th><th class="num">Quantidade contratada</th></tr>${C.map(c=>`<tr><td>${c[0]}</td><td>${esc(c[1])}</td><td class="num">${money(c[2])}</td><td class="num">${c[3]}</td></tr>`).join('')}</table></div></section>`}
+function backup(){return `<section class="panel"><h2>Backup e restauração</h2><p>Os dados ficam no Gestão de Projetos e são os mesmos para toda a equipe. O sistema guarda uma cópia automática a cada 15 minutos de trabalho. Baixe o JSON quando quiser um arquivo seu.</p><div class="toolbar"><button class="btn" data-act="exportJson">Baixar backup JSON</button><button class="btn alt" data-act="exportEnt">Baixar entregas CSV</button>${LIC_CAN.admin?`<label class="btn alt" style="cursor:pointer">Importar JSON <input type="file" id="importFile" accept=".json,application/json" hidden></label>`:''}</div>${LIC_CAN.admin?`<div class="note">Importar ou restaurar substitui os dados desta licitação para todos.</div><button class="btn ghost" data-act="reset">Restaurar histórico original importado</button>`:''}</section>`}
+function download(name,data,type){const a=document.createElement('a');a.href=URL.createObjectURL(new Blob([data],{type}));a.download=name;document.body.appendChild(a);a.click();setTimeout(()=>{URL.revokeObjectURL(a.href);a.remove()},300)}
+function csv(){const r=[['DATA ENTREGA','INSTITUIÇÃO','EMPENHO','PREVISTO','ENTREGUE','Nº NFCe','STATUS','OBSERVAÇÕES']];for(const {e,d} of allD())r.push([dt(d.dataEnt),d.nome,e.num,d.previstoOriginal??'',d.entregueOriginal??'',d.nfOrigem||e.nf||'',statusD(d),d.observacoes||'']);for(const d of S.pendentes)r.push([dt(d.dataEnt),d.nome,'',d.previstoOriginal||'',d.entregueOriginal||'',d.nfOrigem||'',statusD(d),d.observacoes||'']);return '\ufeff'+r.map(x=>x.map(y=>'"'+String(y??'').replace(/"/g,'""')+'"').join(';')).join('\r\n')}
+function action(el){const a=el.dataset.act,i=+el.dataset.i,j=+el.dataset.j,z=+el.dataset.z;if(a==='newEmp'){query='';secFilter='TODAS';selectedEmp='TODOS';empStatusFilter='TODOS';categoryOrder.emp=0;S.emp.unshift({num:'',sec:SEC[0],data:new Date().toISOString().slice(0,10),vemp:null,itensPdf:[],edif:[],observacoes:''});closeOtherEmpCards(S.emp[0]);}else if(a==='newSplit'){S.emp[i].edif.push({nome:'',grupo:'',orc:'',dataEnt:'',itens:[],nfOrigem:'',statusManual:'',observacoes:'',recibo:''});markOpenEmp(S.emp[i]);markOpenSplit(S.emp[i].edif.at(-1));}else if(a==='newItem'){S.emp[i].edif[j].itens.push({c:C[0]?.[0]||S.extras[0]?.id||'',q:1,e:null});S.emp[i].edif[j].statusAuto=true;markOpenEmp(S.emp[i]);markOpenSplit(S.emp[i].edif[j]);}else if(a==='delItem'){if(!confirm('Excluir este item desta separação?'))return;S.emp[i].edif[j].itens.splice(z,1);S.emp[i].edif[j].statusAuto=true;markOpenEmp(S.emp[i]);markOpenSplit(S.emp[i].edif[j]);}else if(a==='delSplit'){if(!confirm('Excluir esta separação e seus itens?'))return;S.emp[i].edif.splice(j,1);markOpenEmp(S.emp[i]);}else if(a==='delEmp'){if(!confirm('Excluir este empenho e todas as suas separações?'))return;S.emp.splice(i,1);}else if(a==='bulkLinkPending'){const rows=[...document.querySelectorAll('.bulkPendingRow:checked')];if(!rows.length){alert('Selecione ao menos uma edificação.');return;}const main=document.getElementById('bulkEmpPending')?.value||'';const plans=[];for(const row of rows){const idx=+row.dataset.pendingIdx;const own=document.querySelector(`.bulkPendingTarget[data-pending-idx="${idx}"]`)?.value||'';const dest=main!==''?main:own;if(dest===''){alert('Escolha um empenho para todas ou selecione individualmente o destino de cada linha. Nenhum dado foi alterado.');return;}if(!S.emp[+dest]||!S.pendentes[idx]){alert('Destino ou registro inválido. Nenhum dado foi alterado.');return;}plans.push({idx,dest:+dest});}for(const plan of plans){S.emp[plan.dest].edif=S.emp[plan.dest].edif||[];S.emp[plan.dest].edif.push(S.pendentes[plan.idx]);markOpenEmp(S.emp[plan.dest]);}for(const idx of plans.map(x=>x.idx).sort((a,b)=>b-a))S.pendentes.splice(idx,1);toast(plans.length+' separação(ões) vinculada(s) com sucesso.');}else if(a==='linkPending'){const x=document.getElementById('link_'+i);if(!x.value){alert('Selecione um empenho');return}const e=S.emp[+x.value],d=S.pendentes.splice(i,1)[0];e.edif.push(d);toast('Separação vinculada ao empenho '+e.num);}else if(a==='csvEnt'||a==='exportEnt'){download('controle-entregas-'+activeLic+'.csv',csv(),'text/csv;charset=utf-8');return}else if(a==='exportJson'){download('backup-licitacao-'+activeLic+'.json',JSON.stringify({...S,licId:activeLic},null,2),'application/json');return}else if(a==='reset'){if(!LIC_CAN.admin){alert('Só quem administra a licitação pode restaurar o histórico.');return}if(!confirm('Restaurar os dados originais importados? Todas as alterações feitas por toda a equipe nesta licitação serão substituídas. Baixe um backup antes.'))return;const o=LIC_ROWS[activeLic]?.originais;S=o?structuredClone(o):emptyLic();activitySnapshot='';LIC_MOTIVO='restauracao'}else return;persist();refresh()}
+function updateBulkPendingCount(){const n=document.querySelectorAll('.bulkPendingRow:checked').length;const label=document.getElementById('bulkPendingCount');if(label)label.textContent=n+' selecionada(s)';const a=document.getElementById('bulkAllPending');const all=document.querySelectorAll('.bulkPendingRow').length;if(a){a.checked=all>0&&n===all;a.indeterminate=n>0&&n<all}}
+
+// Campos de data: não salvar nem redesenhar enquanto o ano estiver incompleto.
+// Interceptação em captura, antes dos listeners de alteração existentes.
+document.addEventListener('change',function(ev){
+ const el=ev.target;
+ if(!(el instanceof HTMLInputElement)||el.type!=='date')return;
+ const v=el.value;
+ if(v && (!/^\d{4}-\d{2}-\d{2}$/.test(v) || Number(v.slice(0,4))<1900 || Number(v.slice(0,4))>2100)){
+   ev.stopImmediatePropagation();
+   return;
+ }
+},true);
+
+document.addEventListener('click',e=>{const sort=e.target.closest('[data-category-sort]');if(sort){const k=sort.dataset.categorySort;categoryOrder[k]=categoryOrder[k]===0?1:categoryOrder[k]===1?-1:0;refresh();return;}const t=e.target.closest('[data-tab]');if(t){if(tab==='emp'&&t.dataset.tab!=='emp')closeEmpView();tab=t.dataset.tab;query='';secFilter='TODAS';refresh();return}const go=e.target.closest('[data-go]');if(go){if(tab==='emp'&&go.dataset.go!=='emp')closeEmpView();tab=go.dataset.go;refresh();return}const a=e.target.closest('[data-act]');if(a){action(a)}});
+document.addEventListener('change',e=>{const x=e.target;if(x.id==='quoteSec'){quoteSec=x.value;applyQuoteFilters();return}if(x.id==='empStatusFilter'){empStatusFilter=x.value;refresh();return}if(x.id==='nfStatusFilter'){nfStatusFilter=x.value;refresh();return}if(x.id==='bulkAllPending'){document.querySelectorAll('.bulkPendingRow').forEach(c=>c.checked=x.checked);updateBulkPendingCount();return;}if(x.classList.contains('bulkPendingRow')){updateBulkPendingCount();return;}if(x.id==='secFilter'){secFilter=x.value;refresh();return}if(x.id==='selectedEmp'){selectedEmp=x.value;refresh();return}if(x.id==='importFile'){const file=x.files?.[0];if(!file)return;if(!LIC_CAN.admin){alert('Só quem administra a licitação pode importar backup.');x.value='';return}file.text().then(txt=>{const v=JSON.parse(txt);if((v.licId||'arapongas')!==activeLic)throw Error('Backup de outra licitação. Abra a licitação correta.');if(!Array.isArray(v.emp)||!Array.isArray(v.pendentes))throw Error('Formato de backup não reconhecido');if(confirm('Substituir os dados desta licitação, para toda a equipe, pelos do backup?')){S=v;activitySnapshot=JSON.stringify(S);LIC_MOTIVO='importacao';persist();refresh();toast('Backup carregado')}}).catch(err=>alert('Não foi possível importar: '+err.message));return}if(x.dataset.p){const p=x.dataset.p;applyPath(p,x.value,x.dataset.num==='1'||p.endsWith('.vemp'));
+ const match=p.match(/^emp\.(\d+)\.edif\.(\d+)\.(?:itens\.\d+\.(?:q|e|c)|dataEnt)$/);
+ if(match){const emp=S.emp[+match[1]],d=emp?.edif[+match[2]];if(d){d.statusAuto=true;markOpenEmp(emp);markOpenSplit(d);persist();}}
+ if(p.endsWith('.q')||p.endsWith('.c')||p.endsWith('.e')||p.endsWith('.nome')||p.endsWith('.statusManual')||p.endsWith('.dataEnt')){const group=x.closest('details.split');if(group){const n=group.querySelector('input[data-p$=".num"]');if(n){const emp=S.emp.find(a=>a.num===n.value);if(emp)markOpenEmp(emp)}}refresh()}else if(p.endsWith('.observacoes'))toast('Observação salva');else if(/^emp\.\d+\.desc$/.test(p))toast('Descrição salva');else if(/^emp\.\d+\.(nf|emi|rec|env)$/.test(p))refresh();}});
+document.addEventListener('input',e=>{if(e.target.id==='quoteSearch'){const pos=e.target.selectionStart;quoteQuery=e.target.value;applyQuoteFilters();const x=document.getElementById('quoteSearch');if(x){x.focus();x.setSelectionRange(pos,pos)}return}if(e.target.id==='search'){const pos=e.target.selectionStart;query=e.target.value;refresh();const x=document.getElementById('search');if(x){x.focus();x.setSelectionRange(pos,pos)}}});
+
+// V3 — fontes de dados únicas: orçamento -> empenho -> separações -> entregas.
+const EXTRA_DEFAULT=[
+ {id:'E1',codigo:'RCO2-6',nome:'Recarga de extintor CO2 de 06kg',preco:100},
+ {id:'E2',codigo:'TMANG',nome:'Teste de mangueira de incêndio Tipo 2 - 1.1/2" 15m',preco:25},
+ {id:'E3',codigo:'S1 15X30',nome:'Placa de Sinalização de Emergência Fotoluminescente 15x30 – rota de fuga (direita)',preco:15},
+ {id:'E4',codigo:'S12 15X30',nome:'Placa de Sinalização de Emergência Fotoluminescente 15x30 – saída de emergência',preco:15},
+ {id:'E5',codigo:'S 20X20',nome:'Placa de Sinalização de Emergência Fotoluminescente 20x20 – equipamentos',preco:0},
+ {id:'E6',codigo:'30LED',nome:'Bloco Autônomo de iluminação de emergência 30 Leds com ponto elétrico (canaleta e tomada)',preco:30},
+ {id:'E7',codigo:'FAROL',nome:'Bloco Autônomo de iluminação de emergência Tipo Farolete 2200 lumens com ponto elétrico (canaleta e tomada)',preco:0},
+ {id:'E8',codigo:'SUEXT',nome:'Suporte de parede para Extintores',preco:7},
+ {id:'E9',codigo:'SUSOLO',nome:'Suporte de Solo para Extintores',preco:0},
+ {id:'E10',codigo:'MANG',nome:'Mangueira de extintor de incêndio PQS',preco:12}
+];
+function initV3(){
+ if(!Array.isArray(S.extras))S.extras=structuredClone(EXTRA_DEFAULT);
+ if(!Array.isArray(S.orcamentos))S.orcamentos=[];
+ for(const e of S.emp){if(!Array.isArray(e.edif))e.edif=[];for(const d of e.edif){if(!Array.isArray(d.itens))d.itens=[];if(d.observacoes==null)d.observacoes='';}}
+}
+initV3();
+const getExtra=id=>S.extras.find(x=>x.id===String(id));
+function itemDef(id){const a=C.find(x=>x[0]===String(id));if(a)return {id:a[0],nome:a[1],preco:a[2],ata:true,codigo:a[0],marca:activeLic==='arapongas'?(['1','3','4','5'].includes(a[0])?'MOCELIN':'EXTINBRASIL'):'—'};const b=getExtra(id);return b?{id:b.id,nome:b.nome,preco:+b.preco||0,ata:false,codigo:b.codigo||b.id,marca:'—'}:{id,nome:'Item '+id,preco:0,ata:false,codigo:id,marca:'—'};}
+function itemOptions(id){return `<optgroup label="Itens da ata">${C.map(a=>`<option value="${esc(a[0])}" ${id===a[0]?'selected':''}>${a[0]} — ${esc(a[1])}</option>`).join('')}</optgroup><optgroup label="Itens complementares">${S.extras.map(a=>`<option value="${esc(a.id)}" ${id===a.id?'selected':''}>${esc(a.codigo)} — ${esc(a.nome)}</option>`).join('')}</optgroup>`;}
+function uiItemTable(items,base,mode='sep'){
+ return `<div class="gridtable"><table><thead><tr><th>Item</th><th>Descrição</th><th class="num">Previsto</th><th class="num">Entregue</th><th class="num">Valor</th><th></th></tr></thead><tbody>${(items||[]).map((x,k)=>{let d=itemDef(x.c),path=base+'.itens.'+k;return `<tr><td>${esc(d.codigo)}</td><td><select class="itempick" data-p="${esc(path)}.c">${itemOptions(x.c)}</select></td><td class="num"><input type="number" min="0" step="1" data-num="1" data-p="${esc(path)}.q" value="${esc(x.q??0)}"></td><td class="num"><input type="number" min="0" step="1" data-num="1" data-p="${esc(path)}.e" placeholder="A definir" value="${esc(x.e??'')}"></td><td class="num price-cell">${d.preco?money((+x.q||0)*d.preco):'A orçar'}</td><td><button class="btn ghost sm" data-act="delItem" data-i="${base.split('.')[1]}" data-j="${base.split('.')[3]}" data-z="${k}" title="Remover item">×</button></td></tr>`}).join('')}</tbody></table></div>`;
+}
+// Abertura dos empenhos é um estado visual, separado dos dados gravados.
+let openEmpCards=new WeakSet();
+let openSplitCards=new WeakSet();
+function markOpenEmp(e){if(e)openEmpCards.add(e)}
+function markOpenSplit(d){if(d)openSplitCards.add(d)}
+function closeOtherEmpCards(except){openEmpCards=new WeakSet();openSplitCards=new WeakSet();if(except)openEmpCards.add(except)}
+// Estado visual temporário: não gravar a abertura dos painéis no backup.
+function closeEmpView(){
+ openEmpCards=new WeakSet();openSplitCards=new WeakSet();
+ document.querySelectorAll('#app details.split[data-emp-index]').forEach(el=>{
+  el.querySelectorAll('details.subpanel').forEach(sub=>sub.open=false);
+  el.open=false;
+ });
+}
+function captureEmpView(){
+ if(tab!=='emp')return;
+ document.querySelectorAll('#app details.split[data-emp-index]').forEach(el=>{
+  const e=S.emp[Number(el.dataset.empIndex)];if(!e)return;
+  if(el.open){openEmpCards.add(e);el.querySelectorAll('details.subpanel[data-split-index]').forEach(sub=>{
+   const d=e.edif?.[Number(sub.dataset.splitIndex)];if(d){if(sub.open)openSplitCards.add(d);else openSplitCards.delete(d)}
+  })}
+  else {openEmpCards.delete(e);(e.edif||[]).forEach(d=>openSplitCards.delete(d))}
+ });
+}
+// O evento toggle funciona quando a seta é acionada pelo usuário.
+document.addEventListener('toggle',event=>{
+ const node=event.target;
+ if(!(node instanceof HTMLDetailsElement)||!node.matches('details.split[data-emp-index]'))return;
+ if(!node.isConnected)return;
+ const emp=S.emp[Number(node.dataset.empIndex)];
+ if(!emp)return;
+ if(node.open)openEmpCards.add(emp);
+ else {
+  openEmpCards.delete(emp);
+  (emp.edif||[]).forEach(d=>openSplitCards.delete(d));
+  node.querySelectorAll('details.subpanel').forEach(sub=>sub.open=false);
+ }
+
+},true);
+// Atualiza o estado das setas das separações somente enquanto a aba está ativa.
+document.addEventListener('toggle',event=>{
+ const node=event.target;
+ if(!(node instanceof HTMLDetailsElement)||!node.isConnected||!node.matches('details.subpanel[data-split-index]'))return;
+ const parent=node.closest('details.split[data-emp-index]');
+ if(!parent)return;
+ const e=S.emp[Number(parent.dataset.empIndex)];
+ const d=e?.edif?.[Number(node.dataset.splitIndex)];
+ if(!d)return;
+ if(parent.open&&node.open){openEmpCards.add(e);openSplitCards.add(d)}
+ else openSplitCards.delete(d);
+},true);
+function empenhos(){
+ let out=`<div class="toolbar"><button class="btn" data-act="newEmp">+ Novo empenho</button></div>`+filters()+`<div class="toolbar">${statusBar("empStatusFilter",empStatusFilter,["CONFERE","INDEFERIMENTO","A DEFINIR"])}${sortCategoryButton("emp","Ordenar por status")}${empSelector()}<span class="hint">Status: CONFERE quando todos os itens previstos foram entregues; INDEFERIMENTO se houver diferença; A DEFINIR enquanto não houver entrega completa. O histórico original é preservado até a edição.</span></div>`;
+ categorySort("emp",S.emp.map((e,i)=>({e,i})),r=>statusEmp(r.e)).forEach(({e,i})=>{
+  if(!hits(e,i)||(selectedEmp!=='TODOS'&&e.num!==selectedEmp)||(empStatusFilter!=='TODOS'&&statusEmp(e)!==empStatusFilter))return;
+  const p=`emp.${i}`,parts=e.edif||[],inad=parts.filter(d=>statusD(d)==='INDEFERIMENTO').length;
+  out+=`<details class="split" data-emp-index="${i}" ${openEmpCards.has(e)?'open':''}><summary><b>${esc(e.num||'Novo empenho')}</b><span class="muted">${esc(e.sec)} · ${parts.length} separações · ${money(officialTotal(e))}</span>${badge(statusEmp(e))}${inad?`<span class="muted">${inad} separação(ões) indeferida(s)</span>`:''}</summary><div class="inside"><div class="fields">${field('Nº do empenho',p+'.num',e.num)}${selectField('Secretaria',p+'.sec',e.sec,SEC)}${field('Data',p+'.data',e.data,'date')}${field('Valor oficial (R$)',p+'.vemp',e.vemp,'number','step="0.01"')}${field('NFCe financeira',p+'.nf',e.nf)}${txt('Observações do empenho',p+'.observacoes',e.observacoes)}</div>${docButtons(p,'Empenho','Nota fiscal','Recibo assinado')}`;
+  if(e.itensPdf&&e.itensPdf.length)out+=`<details><summary><strong>Itens oficiais do empenho (${e.itensPdf.length})</strong> · ${money(sum(e.itensPdf.map(x=>(+x.q||0)*(+x.p||itemDef(x.c).preco))))}</summary><div class="gridtable"><table><tr><th>Item</th><th>Descrição</th><th class="num">Qtd. empenhada</th><th class="num">Unitário</th><th class="num">Total</th></tr>${e.itensPdf.map(x=>`<tr><td>${esc(x.c)}</td><td>${esc(itemDef(x.c).nome)}</td><td class="num">${esc(x.q)}</td><td class="num">${money(x.p??itemDef(x.c).preco)}</td><td class="num">${money((+x.q||0)*(+x.p??itemDef(x.c).preco))}</td></tr>`).join('')}</table></div><p class="hint">Transcrito do PDF original; este quadro não muda os dados históricos.</p></details>`;
+  out+=`<div class="subhead"><h3>Separações por edificação</h3><button class="btn sm" data-act="newSplit" data-i="${i}">+ Adicionar edificação</button></div>`;
+  parts.forEach((d,j)=>{let b=p+'.edif.'+j;out+=`<details class="subpanel" data-split-index="${j}" ${openSplitCards.has(d)?'open':''}><summary class="compactrow"><b>${esc(d.nome||'Edificação sem nome')}</b><span class="muted">${(d.itens||[]).length} item(ns) · ${dt(d.dataEnt)}</span>${badge(statusD(d))}<span class="muted">${esc(d.nfOrigem||e.nf||'')}</span></summary><div class="fields">${field('Edificação / separação',b+'.nome',d.nome)}${field('Nº do orçamento',b+'.orc',d.orc)}${field('Grupo / etapa (opcional)',b+'.grupo',d.grupo)}${field('Data da entrega',b+'.dataEnt',d.dataEnt,'date')}${field('NFCe desta separação',b+'.nfOrigem',d.nfOrigem)}<div><span class="hint">Status calculado pelos itens previstos e entregues</span><div style="margin-top:6px">${badge(statusD(d))}</div></div>${txt('Observações da separação',b+'.observacoes',d.observacoes)}</div>${splitDocButtons(b)}${uiItemTable(d.itens,b)}<div class="toolbar"><button class="btn alt sm" data-act="newItem" data-i="${i}" data-j="${j}">+ Item</button><button class="btn ghost sm" data-act="delSplit" data-i="${i}" data-j="${j}">Remover separação</button></div></details>`});
+  out+=`<div class="toolbar"><button class="btn ghost sm" data-act="delEmp" data-i="${i}">Excluir empenho</button></div></div></details>`;
+ });return out;
+}
+function entregaRegistros(){return [...allD().map(x=>({...x,pend:false})),...S.pendentes.map((d,j)=>({e:null,i:-1,d,j,pend:true}))];}
+function entregas(){
+ const registros=entregaRegistros().filter(({e,d})=>(secFilter==='TODAS'||e?.sec===secFilter)&&(!query||[e?.num,d.nome,d.nfOrigem,d.previstoOriginal,d.entregueOriginal,...(d.itens||[]).map(x=>itemDef(x.c).nome)].join(' ').toLowerCase().includes(query.toLowerCase())));
+ let p=filters()+`<div class="toolbar"><b>${registros.length} edificações</b><span class="muted">Cada item fica em uma linha. NFCe e status históricos preservados por edificação.</span><button class="btn alt sm" data-act="csvEnt">Exportar CSV</button></div><div class="gridtable"><table><thead><tr><th>Entrega</th><th>Edificação</th><th>Empenho</th><th>Item / serviço</th><th class="num">Previsto</th><th class="num">Entregue</th><th>NFCe</th><th>Status</th><th>Observações</th></tr></thead><tbody>`;
+ for(const {e,d,pend,i,j} of registros){let linhas=d.itens?.length?d.itens:[{c:'',q:'',e:''}];for(let k=0;k<linhas.length;k++){let x=linhas[k],c=itemDef(x.c),base=pend?`pendentes.${j}.itens.${k}`:`emp.${i}.edif.${j}.itens.${k}`,pbase=pend?`pendentes.${j}`:`emp.${i}.edif.${j}`;p+=`<tr><td>${k===0?dt(d.dataEnt):''}</td><td>${k===0?`<b>${esc(d.nome)}</b>`:''}</td><td>${k===0?esc(e?.num||'Não vinculado'):''}</td><td>${esc(x.c?c.nome:'Item não classificado')}</td><td class="num">${x.q??'—'}</td><td class="num">${x.e??'A DEFINIR'}</td><td>${k===0?`<input style="width:120px" data-p="${pbase}.nfOrigem" value="${esc(d.nfOrigem||e?.nf||'')}">`:''}</td><td>${k===0?badge(statusD(d)):''}</td><td>${k===0?`<input style="min-width:140px" data-p="${pbase}.observacoes" value="${esc(d.observacoes||'')}">`:''}</td></tr>`}}return p+`</tbody></table></div>`;
+}
+function orcInit(){initV3();}
+function orcItemLine(o,oi,ix){let x=o.itens[ix],d=itemDef(x.c);return `<tr><td><select class="itempick" data-orcp="${oi}.itens.${ix}.c">${itemOptions(x.c)}</select></td><td><b>${d.ata?'ATA':'EXTRA'}</b></td><td class="num"><input type="number" min="0" step="1" data-orcp="${oi}.itens.${ix}.q" value="${esc(x.q??0)}"></td><td class="num">${d.ata?money(d.preco):`<input type="number" min="0" step="0.01" style="width:96px" data-orcp="${oi}.itens.${ix}.p" value="${esc(x.p??d.preco)}">`}</td><td class="num">${!d.ata&&!((x.p??d.preco)>0)?'A orçar':money((+x.q||0)*(d.ata?d.preco:(+(x.p??d.preco))))}</td><td><button class="btn ghost sm" data-orca="delItem" data-i="${oi}" data-j="${ix}">×</button></td></tr>`}
+function orcTotal(o,ata){return sum(o.itens.filter(x=>itemDef(x.c).ata===ata).map(x=>(+x.q||0)*(ata?itemDef(x.c).preco:(+(x.p??itemDef(x.c).preco)||0))))}
+// Importação rápida por código — usa o catálogo atual, sem alterar os preços.
+const normalizeCode=v=>String(v??'').trim().replace(/\s+/g,' ').toUpperCase();
+function parseQuickItems(raw){
+ const map=new Map(), errors=[], totals=new Map();
+ for(const a of C){const k=normalizeCode(a[0]);map.set(k,[a[0]]);}
+ for(const a of S.extras){const k=normalizeCode(a.codigo);if(k)map.set(k,[...(map.get(k)||[]),a.id]);}
+ String(raw).split(/\r?\n/).forEach((line,i)=>{
+  if(!line.trim())return;
+  const m=line.trim().match(/^(.+?)(?:\s*[-–—;:=]\s*|\s+)(\d+)\s*$/);
+  if(!m){errors.push(`Linha ${i+1}: use CÓDIGO - QUANTIDADE.`);return;}
+  const key=normalizeCode(m[1]), ids=map.get(key)||[], qty=Number(m[2]);
+  if(ids.length!==1){errors.push(`Linha ${i+1}: código ${key} ${ids.length?'ambíguo no catálogo':'não encontrado'}.`);return;}
+  if(!Number.isSafeInteger(qty)||qty<=0){errors.push(`Linha ${i+1}: quantidade deve ser um inteiro positivo.`);return;}
+  const total=(totals.get(ids[0])||0)+qty;
+  if(!Number.isSafeInteger(total)){errors.push(`Linha ${i+1}: quantidade muito alta.`);return;}
+  totals.set(ids[0],total);
+ });
+ if(!totals.size&&!errors.length)errors.push('Cole pelo menos um item.');
+ return {errors,items:[...totals].map(([c,q])=>({c,q}))};
+}
+function quickPanel(oi){return `<div class="quick-import"><h3>Colar lista de itens</h3><p class="hint">Um código e uma quantidade por linha. O sistema identifica a descrição, o preço e a origem automaticamente.</p><textarea id="quick-${oi}" rows="5" spellcheck="false" placeholder="SUEXT - 12&#10;30LED - 1&#10;15 - 2&#10;1 - 2" aria-label="Lista de códigos e quantidades"></textarea><div class="toolbar"><button type="button" class="btn" data-orca="quick" data-i="${oi}">Adicionar lista ao orçamento</button><button type="button" class="btn alt" data-orca="quickReplace" data-i="${oi}">Substituir lista atual</button></div><div id="quick-msg-${oi}" role="alert" class="quick-errors"></div><details><summary>Consultar códigos disponíveis</summary><div class="gridtable"><table><tr><th>Código</th><th>Descrição</th><th>Origem</th></tr>${[...C.map(a=>({codigo:a[0],nome:a[1],ata:true})),...S.extras].map(a=>`<tr><td><b>${esc(a.codigo)}</b></td><td>${esc(a.nome)}</td><td>${a.ata?'ATA':'Complementar'}</td></tr>`).join('')}</table></div></details></div>`;}
+function applyQuick(oi,replace){
+ const o=S.orcamentos[oi], input=document.getElementById('quick-'+oi), msg=document.getElementById('quick-msg-'+oi);
+ const result=parseQuickItems(input.value);
+ if(result.errors.length){msg.textContent=result.errors.join('\n');return false;}
+ if(replace&&o.itens.length&&!confirm('Substituir todos os itens deste levantamento?'))return false;
+ if(replace)o.itens=result.items;
+ else for(const x of result.items){const old=o.itens.find(y=>y.c===x.c);if(old)old.q=(+old.q||0)+x.q;else o.itens.push(x);}
+ expandedQuote=o;return true;
+}
+const batchSelected=new Set();
+// Estado de expansão independente da seleção em lote e do backup histórico.
+let expandedQuote=null;
+function syncQuoteExpansion(){
+ const panels=[...document.querySelectorAll('details[data-quote-index]')];
+ for(const panel of panels)if(S.orcamentos[+panel.dataset.quoteIndex]!==expandedQuote)panel.open=false;
+ for(const panel of panels)if(S.orcamentos[+panel.dataset.quoteIndex]===expandedQuote)panel.open=true;
+}
+document.addEventListener('click',ev=>{
+ const header=ev.target.closest('details[data-quote-index]>summary');
+ if(!header)return;
+ if(ev.target.closest('[data-batch-index]'))return;
+ ev.preventDefault();
+ const panel=header.parentElement, quote=S.orcamentos[+panel.dataset.quoteIndex];
+ if(!quote)return;
+ const opening=!panel.open;
+ expandedQuote=opening?quote:null;
+ syncQuoteExpansion();
+});
+
+function batchPanel(){
+ for(const o of batchSelected)if(!S.orcamentos.includes(o))batchSelected.delete(o);
+ return `<section class="panel batch-panel"><h2>Ações em lote</h2><p class="hint">Marque os orçamentos para imprimir ou finalizar. Categorias sem itens não serão impressas.</p><div class="toolbar"><button class="btn alt sm" data-batch="all">Selecionar todos os resultados</button><button class="btn ghost sm" data-batch="none">Limpar seleção</button><b id="batchCount">${batchSelected.size} selecionado(s)</b></div><div class="toolbar"><button class="btn" data-batch="ata">Imprimir ata</button><button class="btn alt" data-batch="extra">Imprimir complementares</button><button class="btn alt" data-batch="both">Imprimir ambos</button><button class="btn" data-batch="finalize">Finalizar e enviar selecionados para sem empenho</button></div></section>`;
+}
+function batchSync(){const c=document.getElementById('batchCount');if(c)c.textContent=batchSelected.size+' selecionado(s)';document.querySelectorAll('[data-batch-index]').forEach(el=>el.checked=batchSelected.has(S.orcamentos[+el.dataset.batchIndex]));document.querySelectorAll('[data-batch="ata"],[data-batch="extra"],[data-batch="both"],[data-batch="finalize"]').forEach(b=>b.disabled=!batchSelected.size);}
+function batchRender(quotes,kind){let chunks=[];const types=kind==='both'?[true,false]:[kind==='ata'];for(const ata of types)for(const o of quotes)if(o.itens.some(x=>itemDef(x.c).ata===ata))chunks.push(`<div class="batch-sheet ${ata?'batch-ata':'batch-extra'}">${quoteHTML(o,ata)}</div>`);return chunks.join('');}
+function formatPrintedQuoteNumbers(quotes){
+ // Preserve exatamente a numeração registrada, inclusive zeros à esquerda.
+ const raw=[...new Set(quotes.map(o=>String(o.numero??'').trim()).filter(Boolean))];
+ if(!raw.length)return 'Orçamentos sem numeração informada';
+ const numeric=raw.every(n=>/^\d+$/.test(n));
+ const numbers=raw.sort((a,b)=>a.localeCompare(b,'pt-BR',{numeric:true,sensitivity:'base'}));
+ if(numeric&&numbers.length>=3){
+  const consecutive=numbers.every((n,i)=>i===0||(BigInt(n)===BigInt(numbers[i-1])+1n));
+  if(consecutive)return `Orçamentos do nº ${numbers[0]} ao ${numbers[numbers.length-1]}`;
+ }
+ return 'Orçamento'+(numbers.length>1?'s':'')+' nº '+(numbers.length===1?numbers[0]:numbers.length===2?numbers.join(' e '):numbers.slice(0,-1).join(', ')+' e '+numbers[numbers.length-1]);
+}
+function batchPrint(kind){
+ const selected=S.orcamentos.filter(o=>batchSelected.has(o));if(!selected.length){alert('Selecione pelo menos um orçamento.');return;}
+ const html=batchRender(selected,kind);if(!html){alert('Nenhum orçamento selecionado possui itens da categoria escolhida.');return;}
+ const printAta=kind==='ata'||kind==='both',printExtra=kind==='extra'||kind==='both';
+ const ata=printAta?sum(selected.map(o=>o.itens.some(x=>itemDef(x.c).ata)?orcTotal(o,true):0)):0;
+ const extra=printExtra?sum(selected.map(o=>o.itens.some(x=>!itemDef(x.c).ata)?orcTotal(o,false):0)):0;
+ const counted=selected.reduce((n,o)=>n+(printAta&&o.itens.some(x=>itemDef(x.c).ata)?1:0)+(printExtra&&o.itens.some(x=>!itemDef(x.c).ata)?1:0),0);
+ const unpriced=printExtra&&selected.some(o=>o.itens.some(x=>!itemDef(x.c).ata&&!(+(x.p??itemDef(x.c).preco)>0)));
+ // Somente os orçamentos com itens efetivamente impressos entram na identificação do resumo.
+ const printedQuotes=selected.filter(o=>(printAta&&o.itens.some(x=>itemDef(x.c).ata))||(printExtra&&o.itens.some(x=>!itemDef(x.c).ata)));
+ const numberLine=formatPrintedQuoteNumbers(printedQuotes);
+ const summary=printedQuotes.length>1?`<section class="batch-grand-total"><div class="batch-summary-bar">RESUMO GERAL DOS ORÇAMENTOS IMPRESSOS</div><div class="batch-summary-body"><div class="batch-summary-numbers">${esc(numberLine)}</div><p>${counted} documento(s) impresso(s) · ${printedQuotes.length} orçamento(s) incluído(s)</p><table><tbody>${printAta?`<tr><th>Total dos orçamentos da ata</th><td>${money(ata)}</td></tr>`:''}${printExtra?`<tr><th>Total dos orçamentos complementares</th><td>${money(extra)}</td></tr>`:''}<tr class="batch-grand-row"><th>VALOR TOTAL DOS ORÇAMENTOS</th><td>${money(ata+extra)}</td></tr></tbody></table>${unpriced?'<p><strong>Atenção:</strong> há itens complementares sem preço definido. O total não inclui seus valores pendentes.</p>':''}</div></section>`:'';
+ document.getElementById('printQuote')?.remove();const box=document.createElement('div');box.id='printQuote';box.className='printonly';box.innerHTML=`<div class="quote-layout batch-layout">${html}${summary}</div>${printFooterHtml()}`;document.body.appendChild(box);document.body.classList.add('quote-print');try{window.print();}finally{document.body.classList.remove('quote-print');box.remove();}
+}
+document.addEventListener('click',e=>{const t=e.target.closest('[data-batch]');if(!t)return;const a=t.dataset.batch;if(a==='all'){S.orcamentos.filter(quoteMatches).forEach(o=>batchSelected.add(o));batchSync();}else if(a==='none'){batchSelected.clear();batchSync();}else if(a==='finalize')batchFinalize();else batchPrint(a);});
+// The checkbox defaults to its native checked state; change handles selection.
+document.addEventListener('change',e=>{const t=e.target;if(!t.matches('[data-batch-index]'))return;const o=S.orcamentos[+t.dataset.batchIndex];if(o){if(t.checked)batchSelected.add(o);else batchSelected.delete(o);}batchSync();});
+
+function orcamentos(){orcInit();let out=`<section class="panel"><h2>Levantamento e geração de orçamentos</h2><p class="hint">Cadastre o que foi encontrado na edificação. O sistema separa automaticamente itens ganhos na ata e serviços complementares; sem duplicar os lançamentos.</p><div class="toolbar"><button class="btn" data-orca="novo">+ Novo levantamento</button><button class="btn alt" data-tab="cat">Editar catálogo complementar</button></div></section>`;
+ out+=quoteFilters()+`<div class="toolbar">${sortCategoryButton("orc","Ordenar por secretaria")}</div>`+batchPanel(); if(!S.orcamentos.some(quoteMatches))out+=`<p class="hint">Nenhum orçamento encontrado.</p>`; categorySort("orc",S.orcamentos.map((o,oi)=>({o,oi})),r=>r.o.secretaria||"").forEach(({o,oi})=>{if(!quoteMatches(o))return;let a=orcTotal(o,true),b=orcTotal(o,false);out+=`<details class="split" name="orcamento-editor" data-quote-index="${oi}" ${expandedQuote===o?'open':''}><summary><input type="checkbox" class="batch-check" data-batch-index="${oi}" aria-label="Selecionar orçamento ${esc(o.numero||o.edificacao||oi+1)}" ${batchSelected.has(o)?'checked':''}><b>${esc(o.numero||'Sem número')} · ${esc(o.edificacao||'Nova edificação')}</b><span class="muted">${esc(o.secretaria||'')} · ${o.itens.length} itens</span><b>${money(a+b)}</b></summary><div class="inside"><div class="fields"><label class="field">Edificação<input data-orcp="${oi}.edificacao" value="${esc(o.edificacao||'')}"></label><label class="field">Orçamento nº<input data-orcp="${oi}.numero" value="${esc(o.numero||'')}"></label><label class="field">Secretaria<select data-orcp="${oi}.secretaria">${opts(SEC,o.secretaria)}</select></label><label class="field">Data<input type="date" data-orcp="${oi}.data" value="${esc(o.data||'')}"></label><label class="field wide">Observações<textarea data-orcp="${oi}.obs">${esc(o.obs||'')}</textarea></label></div>${docButtons("orcamentos."+oi,"Levantamento")}${quickPanel(oi)}<div class="gridtable"><table><thead><tr><th>Item do levantamento</th><th>Origem</th><th class="num">Qtd.</th><th class="num">Unitário (R$)</th><th class="num">Total</th><th></th></tr></thead><tbody>${o.itens.map((x,j)=>orcItemLine(o,oi,j)).join('')}</tbody></table></div><div class="toolbar"><button class="btn alt sm" data-orca="addItem" data-i="${oi}">+ Incluir item do levantamento</button><button class="btn ghost sm" data-orca="delOrc" data-i="${oi}">Excluir levantamento</button></div><div class="mini-kpis"><span>Itens da ata <strong>${money(a)}</strong></span><span>Complementares <strong>${money(b)}</strong></span><span>Total <strong>${money(a+b)}</strong></span></div><div class="toolbar"><button class="btn" data-orca="printAta" data-i="${oi}">Imprimir orçamento da ata</button><button class="btn alt" data-orca="printExtra" data-i="${oi}">Imprimir complementar</button><button class="btn alt" data-orca="printAmbos" data-i="${oi}">Imprimir ambos</button><button class="btn alt" data-orca="criarEmp" data-i="${oi}">${o.flowId&&allD().some(({d})=>d.flowId===o.flowId)?'Já vinculado ao empenho':o.flowId&&S.pendentes.some(d=>d.flowId===o.flowId)?'Atualizar lista sem empenho':'Finalizar e enviar para sem empenho'}</button></div><details><summary>Visualizar orçamentos prontos</summary><div class="quote-layout">${quoteHTML(o,true)}${quoteHTML(o,false)}</div></details></div></details>`;});return out;
+}
+function quoteHTML(o,ata){const rows=o.itens.filter(x=>itemDef(x.c).ata===ata),t=orcTotal(o,ata);if(!rows.length)return `<p class="hint">Nenhum item ${ata?'da ata':'complementar'} neste levantamento.</p>`;return `<div class="quote-box"><div class="quote-title">${ata?'ORÇAMENTO — ITENS DA ATA':'ORÇAMENTO COMPLEMENTAR'} · ${esc(o.edificacao||'Edificação')}</div><div class="quote-head"><b>BZ ENGENHARIA LTDA · CNPJ 43.782.752/0001-64</b><small>Rua Condor, 1460, Sala 04, Centro — Arapongas/PR</small><small>PARA: ${esc(currentMeta().cliente)} — ${esc(o.edificacao||'')}</small><small>Ata ${esc(currentMeta().ata||'—')} · Pregão ${esc(currentMeta().pregao||'—')} · Orçamento nº ${esc(o.numero||'—')} · ${dt(o.data)}</small></div><table><thead><tr><th>${ata?'Item':'Código'}</th><th>Descrição</th>${ata?'<th>Marca</th>':''}<th class="num">Qtd.</th><th class="num">Unitário</th><th class="num">Total</th></tr></thead><tbody>${rows.map(x=>{const d=itemDef(x.c),p=ata?d.preco:(x.p??d.preco);return `<tr><td>${esc(d.codigo)}</td><td>${esc(d.nome)}</td>${ata?`<td>${d.marca}</td>`:''}<td class="num">${esc(x.q)}</td><td class="num">${p>0?money(p):'A orçar'}</td><td class="num">${p>0?money((+x.q||0)*p):'A orçar'}</td></tr>`}).join('')}</tbody></table><div class="quote-total">TOTAL: ${money(t)}${rows.some(x=>!ata&&!((x.p??itemDef(x.c).preco)>0))?' · existem preços pendentes':''}</div></div>`;}
+function itemExtras(){return `<section class="panel"><h2>Itens da ata — valores fixos</h2>${activeLic!=='arapongas'?'<button class="btn" data-lic-item>+ Adicionar item da ata</button>':''}<div class="gridtable"><table><tr><th>Item</th><th>Descrição</th><th class="num">Preço</th><th class="num">Qtd. contrato</th>${activeLic!=='arapongas'?'<th>Ações</th>':''}</tr>${C.map((c,ix)=>`<tr><td>${c[0]}</td><td>${esc(c[1])}</td><td class="num">${money(c[2])}</td><td class="num">${c[3]}</td>${activeLic!=='arapongas'?`<td><button class="btn alt sm" data-lic-item-edit="${ix}">Editar</button></td>`:''}</tr>`).join('')}</table></div><h2>Itens complementares — preços editáveis</h2><p class="hint">Valores iniciais conforme os orçamentos enviados. Valores não informados permanecem como “A orçar”. O preço do catálogo vale para novos lançamentos; cada orçamento pode ter seu próprio preço.</p><div class="gridtable"><table><tr><th>Código</th><th>Descrição</th><th>Preço padrão</th><th></th></tr>${S.extras.map((x,i)=>`<tr><td><input data-extra="${i}.codigo" value="${esc(x.codigo)}" style="width:105px"></td><td><input data-extra="${i}.nome" value="${esc(x.nome)}" style="width:100%"></td><td><input type="number" min="0" step="0.01" style="width:110px" data-extra="${i}.preco" value="${esc(x.preco??'')}"></td><td><button class="btn ghost sm" data-extra-act="del" data-i="${i}">×</button></td></tr>`).join('')}</table></div><button class="btn" data-extra-act="add">+ Adicionar novo item complementar</button></section>`}
+function printFooterHtml(){return `<div class="bim-print-footer">BIM FIRE ENGENHARIA LTDA - ${esc(currentMeta().nome)}</div>`;}
+function printQuote(o,kind){document.getElementById('printQuote')?.remove();const box=document.createElement('div');box.id='printQuote';box.className='printonly';box.innerHTML=`<div class="quote-layout">${kind==='printAta'||kind==='printAmbos'?quoteHTML(o,true):''}${kind==='printExtra'||kind==='printAmbos'?quoteHTML(o,false):''}</div>${printFooterHtml()}`;document.body.appendChild(box);document.body.classList.add('quote-print');window.print();document.body.classList.remove('quote-print');box.remove();}
+function syncPendingQuote(o){
+ const d=o?.flowId&&S.pendentes.find(d=>d.flowId===o.flowId);if(!d)return;
+ d.documentos=o.documentos||d.documentos||[];d.nome=o.edificacao;d.orc=o.numero||'';d.secretaria=o.secretaria;d.observacoes=o.obs||'';
+ d.itens=o.itens.map(x=>({c:x.c,q:+x.q||0,e:null,p:x.p??itemDef(x.c).preco}));
+ d.previstoOriginal=d.itens.map(x=>`${x.q} - ${itemDef(x.c).nome}`).join('\n');
+}
+function transferQuote(o){
+ if(!String(o.edificacao||'').trim()||!o.itens.length||o.itens.some(x=>!Number.isFinite(+x.q)||+x.q<=0)){return {error:'Informe a edificação e quantidades positivas para todos os itens.'};}
+ if(o.flowId&&allD().some(({d})=>d.flowId===o.flowId)){return {error:'Este levantamento já foi vinculado. Edite a separação em Empenhos e separações.'};}
+ const same=d=>o.numero&&String(d.orc||'').trim()===String(o.numero).trim()&&String(d.nome||'').trim().toUpperCase()===String(o.edificacao).trim().toUpperCase();
+ if(allD().some(({d})=>same(d))){return {error:'Já existe uma separação vinculada com esta edificação e número de orçamento. Confira em Empenhos e separações.'};}
+ const old=S.pendentes.find(d=>d.flowId&&d.flowId===o.flowId);
+ if(!old&&S.pendentes.some(same)){return {error:'Já existe um registro sem empenho para esta edificação e orçamento. Confira antes de duplicar.'};}
+ if(!o.flowId)o.flowId='LEV-'+Date.now()+'-'+Math.random().toString(36).slice(2);
+ const items=o.itens.map(x=>({c:x.c,q:+x.q,e:null,p:x.p??itemDef(x.c).preco}));
+ const d={nome:o.edificacao,orc:o.numero||'',secretaria:o.secretaria||SEC[0],dataEnt:'',itens:items,nfOrigem:'',statusOriginal:'A DEFINIR',observacoes:o.obs||'',grupo:'',recibo:'',open:true,flowId:o.flowId,previstoOriginal:items.map(x=>`${x.q} - ${itemDef(x.c).nome}`).join('\n'),entregueOriginal:'A DEFINIR'};
+ d.documentos=o.documentos||[];if(old)Object.assign(old,d);else S.pendentes.unshift(d);
+ return {updated:!!old};
+}
+function createEmpFromOrc(o){
+ const result=transferQuote(o);if(result.error){alert(result.error);return;}
+ persist();tab='pend';query='';refresh();toast('Levantamento enviado para Sem empenho vinculado.');
+}
+function batchFinalize(){
+ const selected=S.orcamentos.filter(o=>batchSelected.has(o));if(!selected.length)return;
+ if(!confirm('Finalizar e enviar '+selected.length+' orçamento(s) para Sem empenho vinculado?'))return;
+ let added=0,updated=0;const errors=[];
+ for(const o of selected){const result=transferQuote(o);if(result.error){errors.push((o.numero||'Sem número')+' — '+(o.edificacao||'Sem edificação')+': '+result.error);continue;}if(result.updated)updated++;else added++;batchSelected.delete(o);}
+ if(added+updated){persist();expandedQuote=null;}
+ const msg=added+' enviado(s), '+updated+' atualizado(s), '+errors.length+' não enviado(s).';
+ if(errors.length){refresh();alert(msg+'\n\n'+errors.join('\n'));}else{tab='pend';query='';refresh();toast(msg);}
+}
+
+// Controles específicos para não interferir no histórico incorporado.
+document.addEventListener('change',ev=>{const el=ev.target;
+ if(el.dataset.orcp){const parts=el.dataset.orcp.split('.'),oi=+parts.shift();let n=S.orcamentos[oi];for(const k of parts.slice(0,-1))n=n[k];const k=parts.at(-1);n[k]=['q','p'].includes(k)?(el.value===''?null:+el.value):el.value;expandedQuote=S.orcamentos[oi];syncPendingQuote(S.orcamentos[oi]);persist();refresh();return;}
+ if(el.dataset.extra){let [i,k]=el.dataset.extra.split('.');S.extras[+i][k]=k==='preco'?(el.value===''?0:+el.value):el.value;persist();refresh();return;}
+ if(el.dataset.p){let p=el.dataset.p;if(/\.edif\.\d+\./.test(p)){const m=p.match(/^emp\.(\d+)\.edif\.(\d+)\./);if(m){const emp=S.emp[+m[1]];const d=emp.edif[+m[2]];d.open=true;emp.newOpen=true;}}}
+});
+document.addEventListener('click',ev=>{const t=ev.target.closest('[data-orca]');if(t){const a=t.dataset.orca,i=+t.dataset.i,j=+t.dataset.j;
+ if(a==='novo'){S.orcamentos.unshift({numero:'',edificacao:'',secretaria:SEC[0],data:new Date().toISOString().slice(0,10),obs:'',itens:[]});expandedQuote=S.orcamentos[0];}
+ else if(a==='quick'||a==='quickReplace'){if(!applyQuick(i,a==='quickReplace'))return;toast('Itens importados para o orçamento.');}
+ else if(a==='addItem'){S.orcamentos[i].itens.push({c:C[0]?.[0]||S.extras[0]?.id||'',q:1});expandedQuote=S.orcamentos[i];}
+ else if(a==='delItem'){S.orcamentos[i].itens.splice(j,1);expandedQuote=S.orcamentos[i];}
+ else if(a==='delOrc'){if(!deleteQuote(i))return;}
+ else if(a==='criarEmp'){createEmpFromOrc(S.orcamentos[i]);return;}
+ else if(a.startsWith('print')){printQuote(S.orcamentos[i],a);return;}
+ if(['quick','quickReplace','addItem','delItem'].includes(a))syncPendingQuote(S.orcamentos[i]);persist();refresh();return;}
+ const x=ev.target.closest('[data-extra-act]');if(x){if(x.dataset.extraAct==='add')S.extras.push({id:'U'+Date.now(),codigo:'NOVO',nome:'Novo item complementar',preco:0});else if(x.dataset.extraAct==='del'){if(!confirm('Remover item complementar do catálogo?'))return;S.extras.splice(+x.dataset.i,1)}persist();refresh();}
+});
+// Usar nova tabela de itens mantendo funcionalidade de exportação e edição global.
+function items(){return itemExtras();}
+function csv(){const r=[['DATA ENTREGA','INSTITUIÇÃO','EMPENHO','ITEM','DESCRIÇÃO','PREVISTO','ENTREGUE','NFCe','STATUS','OBSERVAÇÕES']];for(const {e,d} of entregaRegistros())for(const x of d.itens||[])r.push([dt(d.dataEnt),d.nome,e?.num||'',itemDef(x.c).codigo,itemDef(x.c).nome,x.q??'',x.e??'',d.nfOrigem||e?.nf||'',statusD(d),d.observacoes||'']);return '\ufeff'+r.map(x=>x.map(y=>'"'+String(y??'').replace(/"/g,'""')+'"').join(';')).join('\r\n')}
+
+
+let driveRoot=null;
+const BASE_DRIVE='';
+function auditDoc(message,detail=''){(S.atividades??=[]).unshift({id:crypto.randomUUID(),at:new Date().toISOString(),type:'documento',message,detail});}
+function reasonFor(label){const r=prompt('Justificativa obrigatória para excluir '+label+':');if(r===null)return null;if(!r.trim()){alert('Informe uma justificativa. Nada foi excluído.');return null;}return r.trim();}
+function deleteQuote(i){const o=S.orcamentos[i];if(!o)return false;if(o.flowId&&allD().some(({d})=>d.flowId===o.flowId)){alert('Este levantamento já está vinculado a um empenho. A exclusão foi bloqueada para preservar o histórico oficial.');return false;}const label=(o.numero||'Sem número')+' · '+o.edificacao;const r=reasonFor(label);if(!r)return false;if(!confirm('Excluir o levantamento e seu registro sem empenho, se houver? Os arquivos no Drive não serão apagados.'))return false;(S.cancelados??=[]).push({at:new Date().toISOString(),reason:r,levantamento:structuredClone(o),pendentes:S.pendentes.filter(d=>o.flowId&&d.flowId===o.flowId)});if(o.flowId)S.pendentes=S.pendentes.filter(d=>d.flowId!==o.flowId);S.orcamentos.splice(i,1);auditDoc('Levantamento '+label+' excluído','Justificativa: '+r);return true;}
+function docTarget(path){return path.split('.').reduce((a,k)=>a?.[k],S);}
+function docButtons(path,...types){
+ if(tab!=='docs')return '';
+ const obj=docTarget(path),docs=obj?.documentos||[];
+ return `<div class="doc-compact"><div class="doc-files"><span class="muted">Anexos (${docs.length})</span>${docs.length?docs.map((d,i)=>`<span class="doc-file"><button class="btn alt sm doc-file-name" data-doc-open="${esc(path)}" data-doc-index="${i}" title="${esc(d.nome)}">📎 ${esc(d.nome)}</button><button class="btn ghost sm" data-doc-remove="${esc(path)}" data-doc-index="${i}" title="Desvincular documento">×</button></span>`).join(''):'<span class="muted">Nenhum arquivo anexado</span>'}</div><details class="doc-add" data-doc-panel="${esc(path)}" ${obj&&docUploadExpanded.has(obj)?'open':''}><summary>Adicionar arquivos</summary><div class="doc-drop-grid">${types.map(t=>`<div class="doc-drop" data-drop-path="${esc(path)}" data-drop-type="${esc(t)}"><b>${esc(t)}</b><small>Arraste e solte arquivos aqui</small><button class="btn alt sm" data-doc-target="${esc(path)}" data-doc-type="${esc(t)}">Selecionar arquivos / Drive</button></div>`).join('')}</div></details></div>`;
+}
+
+// Abertura e filtros da aba Documentos, independentes dos filtros dos empenhos.
+let docQuery='',docSec='TODAS',docReceipt='TODOS';
+const docExpanded=new WeakSet();
+const docUploadExpanded=new WeakSet(),docPartExpanded=new WeakSet();
+function resetDocUploads(e){docUploadExpanded.delete(e);for(const d of e.edif||[]){docUploadExpanded.delete(d);docPartExpanded.delete(d);}}
+function captureDocPanels(){
+ document.querySelectorAll('.doc-emp').forEach(el=>{const e=S.emp[+el.dataset.docEmp];if(!e)return;if(el.open)docExpanded.add(e);else {docExpanded.delete(e);resetDocUploads(e);}});
+ document.querySelectorAll('[data-doc-part]').forEach(el=>{const obj=docTarget(el.dataset.docPart);if(obj&&el.closest('.doc-emp')?.open){if(el.open)docPartExpanded.add(obj);else docPartExpanded.delete(obj);}});
+ document.querySelectorAll('[data-doc-panel]').forEach(el=>{const obj=docTarget(el.dataset.docPanel),parent=el.closest('.doc-emp');if(obj&&(!parent||parent.open)){if(el.open)docUploadExpanded.add(obj);else docUploadExpanded.delete(obj);}});
+}
+const docNorm=v=>String(v??'').normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase().trim();
+const isReceipt=d=>docNorm(d.tipo).includes('recibo');
+function splitDocButtons(path){return docButtons(path,'Levantamento');}
+function documentReceiptCount(e){return (e.documentos||[]).filter(isReceipt).length;}
+function documentsPage(){
+ const controls=`<section class="panel"><h2>Documentos • Google Drive</h2><p class="hint">Pasta principal: ${esc(currentMeta().drive||'Selecione a pasta desta licitação')}</p><p class="hint">Recibos: NFC / CONTROLE DE ENTREGA / RECIBOS DIGITALIZADOS.</p><div class="toolbar"><button class="btn" data-connect-drive>Selecionar pasta da licitação</button><span>${driveRoot?'Pasta autorizada: '+esc(driveRoot.name):'Pasta ainda não autorizada nesta sessão'}</span><a href="https://drive.google.com/drive/my-drive" target="_blank" rel="noopener">Abrir Google Drive</a></div><p class="hint">Abra a seta do empenho para vincular seus documentos. Um recibo geral pode atender todas as separações. Recibos individuais antigos permanecem acessíveis.</p></section><section class="panel"><div class="toolbar" style="margin:0"><input id="docSearch" type="search" placeholder="Buscar nº do empenho, NFCe, edificação ou arquivo" value="${esc(docQuery)}"><select id="docSec"><option value="TODAS">Todas as secretarias</option>${SEC.map(x=>`<option${x===docSec?' selected':''}>${esc(x)}</option>`).join('')}</select><select id="docReceipt"><option value="TODOS">Todos os recibos</option><option value="COM" ${docReceipt==='COM'?'selected':''}>Com recibo geral</option><option value="SEM" ${docReceipt==='SEM'?'selected':''}>Sem recibo geral</option></select><button class="btn alt sm" id="docClear">Limpar filtros</button><span id="docCount" class="muted"></span></div><div class="toolbar" style="margin:9px 0 0"><button class="btn alt sm" id="docExpand">Expandir resultados</button><button class="btn alt sm" id="docCollapse">Recolher todos</button></div></section>`;
+ const matches=(e)=>{const ds=e.edif||[];let text=[e.num,e.sec,e.nf,e.desc,...(e.documentos||[]).map(d=>d.nome),...ds.flatMap(d=>[d.nome,d.orc,d.nfOrigem,...(d.documentos||[]).map(a=>a.nome)])].join(' ');return (docSec==='TODAS'||e.sec===docSec)&&(docReceipt==='TODOS'||(docReceipt==='COM'?documentReceiptCount(e)>0:documentReceiptCount(e)===0))&&docNorm(text).includes(docNorm(docQuery));};
+ const cards=S.emp.map((e,i)=>{const p='emp.'+i,parts=e.edif||[],n=documentReceiptCount(e);return `<details class="split doc-emp" data-doc-emp="${i}" ${docExpanded.has(e)?'open':''} ${matches(e)?'':'hidden'}><summary><b>${esc(e.num||'Sem número')}</b><span class="muted">${esc(e.sec)} · ${parts.length} separação(ões)${e.nf?' · NF '+esc(e.nf):''}</span>${n?'<span class="badge ok">Recibo geral vinculado</span>':'<span class="badge neutral">Sem recibo geral</span>'}</summary><div class="inside"><h3>Documentos do empenho inteiro</h3>${docButtons(p,'Empenho','Nota fiscal','Recibo assinado')}<p class="hint">O recibo anexado aqui vale para todo o empenho, inclusive suas edificações.</p><h3>Separações por edificação</h3>${parts.map((d,j)=>`<details class="subpanel doc-part" data-doc-part="${p}.edif.${j}" ${docPartExpanded.has(d)?'open':''}><summary><b>${esc(d.nome||'Edificação sem nome')}</b> <span class="muted">${(d.documentos||[]).length} documento(s)</span></summary><div style="padding-top:8px">${splitDocButtons(p+'.edif.'+j)}</div></details>`).join('')||'<p class="hint">Nenhuma separação cadastrada.</p>'}</div></details>`}).join('');
+ const others=S.orcamentos.map((o,i)=>`<div class="doc-other" data-doc-other="1" data-doc-text="${esc(docNorm([o.numero,o.edificacao,...(o.documentos||[]).map(d=>d.nome)].join(' ')))}" data-doc-secret="${esc(o.secretaria||'')}"><details class="subpanel"><summary><b>Levantamento ${esc(o.numero)} · ${esc(o.edificacao)}</b></summary>${docButtons('orcamentos.'+i,'Levantamento')}</details></div>`).join('')+S.pendentes.map((d,i)=>`<div class="doc-other" data-doc-other="1" data-doc-text="${esc(docNorm([d.nome,d.orc,...(d.documentos||[]).map(a=>a.nome)].join(' ')))}" data-doc-secret="${esc(d.secretaria||'')}"><details class="subpanel"><summary><b>Sem empenho · ${esc(d.nome)}</b></summary>${docButtons('pendentes.'+i,'Levantamento','Recibo assinado')}</details></div>`).join('');
+ return controls+`<div id="docEmps">${cards}<p id="docEmpty" class="empty" ${S.emp.some(matches)?'hidden':''}>Nenhum empenho encontrado.</p></div><section class="panel" id="docOthers" ${docReceipt==='TODOS'?'':'hidden'}><details><summary><b>Levantamentos e registros sem empenho</b></summary>${others||'<p class="hint">Nenhum registro.</p>'}</details></section><style>.doc-emp[hidden],.doc-other[hidden],#docOthers[hidden],#docEmpty[hidden]{display:none!important}.doc-emp .inside h3{font-size:15px;margin:10px 0}.doc-part>summary{cursor:pointer}.doc-part .toolbar{margin:8px 0}</style>`;
+}
+function filterDocuments(){
+ const q=docNorm(docQuery);let count=0;
+ document.querySelectorAll('.doc-emp').forEach(el=>{const e=S.emp[+el.dataset.docEmp];if(!e)return;const text=[e.num,e.sec,e.nf,e.desc,...(e.documentos||[]).map(d=>d.nome),...(e.edif||[]).flatMap(d=>[d.nome,d.orc,d.nfOrigem,...(d.documentos||[]).map(a=>a.nome)])].join(' ');el.hidden=!(docNorm(text).includes(q)&&(docSec==='TODAS'||e.sec===docSec)&&(docReceipt==='TODOS'||(docReceipt==='COM'?documentReceiptCount(e)>0:documentReceiptCount(e)===0)));if(!el.hidden)count++;});
+ document.querySelectorAll('.doc-other').forEach(el=>{el.hidden=!(el.dataset.docText.includes(q)&&(docSec==='TODAS'||el.dataset.docSecret===docSec));});
+ const other=document.getElementById('docOthers');if(other)other.hidden=docReceipt!=='TODOS'||![...other.querySelectorAll('.doc-other')].some(el=>!el.hidden);
+ const c=document.getElementById('docCount');if(c)c.textContent=`${count} de ${S.emp.length} empenho(s)`;const empty=document.getElementById('docEmpty');if(empty)empty.hidden=count>0;
+}
+document.addEventListener('toggle',ev=>{const el=ev.target;if(!el.isConnected)return;if(el.matches?.('.doc-emp')){const e=S.emp[+el.dataset.docEmp];if(e){if(el.open)docExpanded.add(e);else {docExpanded.delete(e);resetDocUploads(e);el.querySelectorAll('.doc-add,.doc-part').forEach(x=>x.open=false);}}}},true);
+// An upload panel stays open until its parent empenho is closed.
+document.addEventListener('click',ev=>{const summary=ev.target.closest('.doc-add>summary');if(!summary)return;const el=summary.parentElement;if(el.open&&el.closest('.doc-emp'))ev.preventDefault();});
+document.addEventListener('input',ev=>{if(ev.target.id==='docSearch'){docQuery=ev.target.value;filterDocuments();}});
+document.addEventListener('change',ev=>{if(ev.target.id==='docSec'){docSec=ev.target.value;filterDocuments();}if(ev.target.id==='docReceipt'){docReceipt=ev.target.value;filterDocuments();}});
+document.addEventListener('click',ev=>{const id=ev.target.id;if(id==='docClear'){docQuery='';docSec='TODAS';docReceipt='TODOS';document.getElementById('docSearch').value='';document.getElementById('docSec').value='TODAS';document.getElementById('docReceipt').value='TODOS';filterDocuments();}if(id==='docExpand'||id==='docCollapse')document.querySelectorAll('.doc-emp').forEach(el=>{if(id==='docCollapse'||!el.hidden){el.open=id==='docExpand';const e=S.emp[+el.dataset.docEmp];if(e){if(el.open)docExpanded.add(e);else {docExpanded.delete(e);resetDocUploads(e);el.querySelectorAll('.doc-add,.doc-part').forEach(x=>x.open=false);}}}});});
+async function connectDrive(){if(!activeProfile)throw Error('Entre no perfil antes de conectar o Drive.');if(!window.showDirectoryPicker)throw Error('Use Chrome ou Edge com suporte à seleção de pastas, ou vincule por link do Drive.');driveRoot=await showDirectoryPicker({mode:'readwrite'});refresh();return driveRoot;}
+async function scanFiles(dir,prefix='',out=[]){for await(const h of dir.values()){if(h.kind==='directory')await scanFiles(h,prefix+h.name+'/',out);else out.push(prefix+h.name);}return out;}
+// Prefer the operational folders over the historical backup; never delete files.
+function drivePathPriority(p,type){const path=docNorm(p);const t=docNorm(type);const archive=path.split('/').includes('sistema licitacao');const preferred=t.includes('recibo')?'nfc/controle de entrega/recibos digitalizados/':t.includes('nota')?'nfc/':t.includes('empenho')?'empenhos/':'levantamentos/';return (archive?100:0)+(path.startsWith(preferred)?0:10);}
+async function uniqueDriveFiles(paths,type){const groups=new Map();for(const p of new Set(paths)){const key=p.split('/').at(-1).normalize('NFC').toLocaleLowerCase('pt-BR');if(!groups.has(key))groups.set(key,[]);groups.get(key).push(p);}const result=[];for(const g of groups.values()){g.sort((a,b)=>drivePathPriority(a,type)-drivePathPriority(b,type)||a.length-b.length||a.localeCompare(b,'pt-BR'));if(g.length===1){result.push(g[0]);continue;}const seen=new Set();for(const p of g){try{const f=await (await fileAt(p)).getFile();const digest=await crypto.subtle.digest('SHA-256',await f.arrayBuffer());const key=f.size+':'+Array.from(new Uint8Array(digest),b=>b.toString(16).padStart(2,'0')).join('');if(seen.has(key))continue;seen.add(key);result.push(p);}catch(e){result.push(p);}}}return result.sort((a,b)=>drivePathPriority(a,type)-drivePathPriority(b,type)||a.localeCompare(b,'pt-BR'));}
+
+async function fileAt(path){let h=driveRoot;const p=path.split('/');for(const k of p.slice(0,-1))h=await h.getDirectoryHandle(k);return h.getFileHandle(p.at(-1));}
+function chooseFromList(title,arr){return new Promise(resolve=>{const d=document.createElement('dialog');d.style.cssText='width:min(700px,90vw);max-height:80vh;padding:20px;overflow:auto;border:1px solid #bb0b0b;border-radius:8px';const h=document.createElement('h3');h.textContent=title;const q=document.createElement('input');q.placeholder='Buscar pelo nome ou pasta';q.style.width='100%';const list=document.createElement('div');list.style.cssText='max-height:45vh;overflow:auto';const close=document.createElement('button');close.textContent='Cancelar';d.append(h,q,list,close);document.body.append(d);let result=null;function render(){list.replaceChildren();for(const v of arr.filter(x=>x.toLowerCase().includes(q.value.toLowerCase())).slice(0,500)){const b=document.createElement('button');b.textContent=v;b.style.cssText='display:block;width:100%;text-align:left;padding:8px;margin:3px 0';b.onclick=()=>{result=v;d.close()};list.append(b);}}q.oninput=render;close.onclick=()=>d.close();d.onclose=()=>{d.remove();resolve(result)};render();d.showModal();});}
+async function scanDirs(dir,prefix='',out=['']){for await(const h of dir.values())if(h.kind==='directory'){const p=prefix+h.name+'/';out.push(p);await scanDirs(h,p,out);}return out;}
+function localFile(){return new Promise(resolve=>{const x=document.createElement('input');x.type='file';x.onchange=()=>resolve(x.files[0]);x.oncancel=()=>resolve(null);x.click();});}
+function validDriveLink(raw){try{const u=new URL(raw);return u.protocol==='https:'&&['drive.google.com','docs.google.com'].includes(u.hostname)?u.href:null;}catch{return null;}}
+function docMode(type){return new Promise(resolve=>{const d=document.createElement('dialog');d.className='doc-modal';const h=document.createElement('h3');h.textContent='Anexar '+type;d.append(h);let result=null;for(const [v,label] of [['existing','Selecionar arquivo existente no Drive'],['copy','Selecionar arquivos do computador / disco G: (vincular existentes)'],['link','Colar link do Google Drive'],['cancel','Cancelar']]){const b=document.createElement('button');b.className='btn alt';b.textContent=label;b.onclick=()=>{result=v;d.close()};d.append(b)}d.onclose=()=>{d.remove();resolve(result)};document.body.append(d);d.showModal()});}
+function localFiles(){return new Promise(resolve=>{const x=document.createElement('input');x.type='file';x.multiple=true;x.onchange=()=>resolve([...x.files]);x.oncancel=()=>resolve([]);x.click()});}
+function targetPresent(t){return [...S.emp,...S.orcamentos,...S.pendentes,...allD().map(x=>x.d)].includes(t)}
+function registerDocs(target,docs){if(!targetPresent(target))throw Error('Registro não está mais disponível.');let count=0;for(const d of docs){if((target.documentos??=[]).some(x=>x.path&&x.path===d.path||x.url&&x.url===d.url))continue;target.documentos.push(d);auditDoc(d.tipo+' vinculado: '+d.nome);count++;}if(target.flowId){for(const z of [...S.orcamentos,...S.pendentes,...allD().map(x=>x.d)])if(z!==target&&z.flowId===target.flowId)z.documentos=target.documentos;}persist();refresh();toast(count?count+' documento(s) vinculado(s)':'Documento já vinculado');}
+async function sameDocBytes(a,b){if(a.size!==b.size)return false;const step=1024*1024;for(let off=0;off<a.size;off+=step){const x=new Uint8Array(await a.slice(off,off+step).arrayBuffer()),y=new Uint8Array(await b.slice(off,off+step).arrayBuffer());for(let i=0;i<x.length;i++)if(x[i]!==y[i])return false;}return true;}
+async function linkExistingDocs(type,files){const paths=await scanFiles(driveRoot);const docs=[],fresh=[];const key=n=>n.normalize('NFC').toLocaleLowerCase('pt-BR');for(const f of files){const candidates=paths.filter(p=>key(p.split('/').at(-1))===key(f.name)).sort((a,b)=>drivePathPriority(a,type)-drivePathPriority(b,type)||a.length-b.length||a.localeCompare(b,'pt-BR'));let found=null;for(const p of candidates){const original=await (await fileAt(p)).getFile();if(await sameDocBytes(f,original)){found=p;break;}}if(found)docs.push({nome:found.split('/').at(-1),path:found,tipo:type});else fresh.push(f);}return {docs,fresh};}
+async function copyDocs(target,type,files){if(!files.length)return;if(!driveRoot)await connectDrive();const matched=await linkExistingDocs(type,files);if(matched.docs.length)registerDocs(target,matched.docs);files=matched.fresh;if(!files.length)return;if(!confirm(files.length+' arquivo(s) sem cópia idêntica com o mesmo nome na pasta da licitação. Deseja copiar somente estes arquivos para o Drive?'))return;const dirs=await scanDirs(driveRoot);const norm=docNorm(type);const preferred=norm.includes('recibo')?'nfc/controle de entrega/recibos digitalizados/':norm.includes('nota')?'nfc/':norm.includes('empenho')?'empenhos/':'levantamentos/';const sorted=dirs.slice().sort((a,b)=>Number(docNorm(b)===preferred)-Number(docNorm(a)===preferred));const folder=await chooseFromList('Pasta de destino para '+files.length+' arquivo(s)',sorted.map(x=>x||'(raiz)'));if(folder===null)return;const rel=folder==='(raiz)'?'':folder;let dir=driveRoot;for(const k of rel.split('/').filter(Boolean))dir=await dir.getDirectoryHandle(k);const docs=[],errors=[];for(const f of files){try{let name=f.name;try{await dir.getFileHandle(name);errors.push(name+' — já existe; selecione o arquivo existente para vincular.');continue;}catch(e){if(e.name!=='NotFoundError')throw e;}const h=await dir.getFileHandle(name,{create:true});const w=await h.createWritable();await w.write(f);await w.close();docs.push({nome:name,path:rel+name,tipo:type});}catch(e){errors.push(f.name+' — '+e.message)}}if(docs.length)registerDocs(target,docs);if(errors.length)alert(errors.join('\n'));}
+async function attachDoc(path,type){const target=docTarget(path);if(!target)return;const mode=await docMode(type);if(mode==='link'){const u=validDriveLink(prompt('Cole o link de compartilhamento do Drive:')||'');if(!u)return;const nome=prompt('Nome do documento:',type);if(nome?.trim())registerDocs(target,[{nome:nome.trim(),url:u,tipo:type}]);}else if(mode==='existing'){if(!driveRoot)await connectDrive();const p=await chooseFromList('Selecionar arquivo existente no Drive',await uniqueDriveFiles(await scanFiles(driveRoot),type));if(p)registerDocs(target,[{nome:p.split('/').at(-1),path:p,tipo:type}]);}else if(mode==='copy'){const files=await localFiles();await copyDocs(target,type,files);}}
+for(const event of ['dragenter','dragover','dragleave','drop'])document.addEventListener(event,async ev=>{const z=ev.target.closest?.('.doc-drop');if(!z)return;ev.preventDefault();if(event==='dragenter'||event==='dragover'){z.classList.add('dragging');if(ev.dataTransfer)ev.dataTransfer.dropEffect='copy';return;}if(event==='dragleave'){if(!z.contains(ev.relatedTarget))z.classList.remove('dragging');return;}z.classList.remove('dragging');const target=docTarget(z.dataset.dropPath),type=z.dataset.dropType;if(!target)return;const files=[...ev.dataTransfer.files];try{if(files.length)await copyDocs(target,type,files);else{const u=validDriveLink((ev.dataTransfer.getData('text/uri-list')||ev.dataTransfer.getData('text/plain')).trim());if(u)registerDocs(target,[{nome:type,url:u,tipo:type}]);else alert('Arraste arquivos do Explorador de Arquivos ou um link do Google Drive.');}}catch(e){if(e.name!=='AbortError')alert('Não foi possível anexar: '+e.message);}});
+
+document.addEventListener('click',async ev=>{const b=ev.target.closest('[data-connect-drive],[data-doc-target],[data-doc-open],[data-doc-remove],[data-cancel-pending]');if(!b)return;try{if(b.hasAttribute('data-connect-drive'))await connectDrive();else if(b.dataset.docTarget)await attachDoc(b.dataset.docTarget,b.dataset.docType);else if(b.dataset.docOpen){const d=docTarget(b.dataset.docOpen)?.documentos[+b.dataset.docIndex];if(d.url){window.open(d.url,'_blank','noopener');return;}if(!driveRoot)await connectDrive();const f=await (await fileAt(d.path)).getFile();download(f.name,f,f.type||'application/octet-stream');}else if(b.dataset.docRemove){const t=docTarget(b.dataset.docRemove);const d=t.documentos[+b.dataset.docIndex];if(confirm('Desvincular '+d.nome+'? O arquivo original não será apagado.')){t.documentos.splice(+b.dataset.docIndex,1);auditDoc('Documento desvinculado: '+d.nome);persist();refresh();}}else if(b.hasAttribute('data-cancel-pending')){const i=+b.dataset.cancelPending,d=S.pendentes[i];const oi=d.flowId?S.orcamentos.findIndex(o=>o.flowId===d.flowId):-1;if(oi>=0){if(!deleteQuote(oi))return;}else {const r=reasonFor(d.nome);if(!r||!confirm('Excluir este registro sem empenho?'))return;(S.cancelados??=[]).push({at:new Date().toISOString(),reason:r,pendentes:[structuredClone(d)]});S.pendentes.splice(i,1);auditDoc('Registro sem empenho excluído: '+d.nome,'Justificativa: '+r);}persist();refresh();}}catch(e){if(e.name!=='AbortError')alert('Não foi possível concluir: '+e.message);}});
+
+
+const THEME_KEY='bimfire448_theme_v1';
+function setTheme(t){document.documentElement.dataset.theme=t;try{localStorage.setItem(THEME_KEY,t)}catch{};const b=document.getElementById('themeToggle');if(b)b.textContent=t==='dark'?'☀ Tema claro':'☾ Tema escuro';}
+function toggleTheme(){setTheme(document.documentElement.dataset.theme==='dark'?'light':'dark')}
+function enterProfile(nome){activeProfile=nome;document.getElementById('profileLabel').textContent=nome+(LIC_CAN.editar?'':' · somente leitura');document.getElementById('systemHeader').hidden=false;document.getElementById('app').hidden=false;refresh();}
+function logout(){licEnviar('sair',{})}
+document.getElementById('themeToggle').onclick=toggleTheme;
+document.getElementById('logoutProfile').onclick=logout;document.getElementById('manageProfiles').onclick=()=>licEnviar('gestao',{});
+document.addEventListener('change',e=>{if(e.target.id==='agendaMonth'){agendaMonth=e.target.value;refresh();}});
+
+const registryKey='bimfire_licitacoes_v1';
+const originalMeta={id:'arapongas',nome:'Licitação de extintores · Arapongas',cliente:'Município de Arapongas',ata:'448/2026',pregao:'039/2026',secretarias:BASE_SEC,drive:BASE_DRIVE};
+function registry(){const all=LIC_REG;const base=all.find(x=>x.id==='arapongas');return [base?{...originalMeta,...base}:originalMeta,...all.filter(x=>x.id!=='arapongas')]}
+function currentMeta(){return registry().find(x=>x.id===activeLic)||originalMeta}
+function emptyLic(){return {emp:[],pendentes:[],orcamentos:[],extras:[],atividades:[],contractItems:[],licId:activeLic}}
+function applyLicCatalog(){C=activeLic==='arapongas'?BASE_C:(S.contractItems||[]);SEC=currentMeta().secretarias||['GERAL'];}
+function switchLic(id){if(!registry().some(x=>x.id===id))return;persist();closeEmpView();activeLic=id;STORAGE_KEY=id==='arapongas'?BASE_KEY:BASE_KEY+'_'+id;S=load();applyLicCatalog();activitySnapshot=JSON.stringify(S);driveRoot=null;expandedQuote=null;batchSelected.clear();docQuery='';docSec='TODAS';docReceipt='TODOS';query='';secFilter='TODAS';selectedEmp='TODOS';quoteQuery='';quoteSec='TODAS';empStatusFilter='TODOS';nfStatusFilter='TODOS';agendaMonth='all';categoryOrder={emp:0,nf:0,orc:0};tab='resumo';document.getElementById('app').innerHTML='';refresh();}
+function licPage(){return `<section class="panel"><h2>Minhas licitações</h2><p class="hint">Cada licitação tem seus próprios empenhos, orçamentos, itens, documentos e financeiro. Dados salvos no Gestão de Projetos e compartilhados com a equipe.</p><button class="btn" data-lic-new>+ Nova licitação</button><div class="gridtable" style="margin-top:12px"><table><tr><th>Licitação</th><th>Cliente</th><th>Ata / Pregão</th><th></th></tr>${registry().map(m=>`<tr><td><b>${esc(m.nome)}</b>${m.id===activeLic?' · Atual':''}</td><td>${esc(m.cliente)}</td><td>${esc(m.ata||'—')} / ${esc(m.pregao||'—')}</td><td><button class="btn alt sm" data-lic-open="${esc(m.id)}">Abrir</button> <button class="btn ghost sm" data-lic-edit="${esc(m.id)}">Renomear / Editar</button></td></tr>`).join('')}</table></div></section>`}
+function licDialog(id){if(!LIC_CAN.admin){alert('Só quem administra pode criar ou editar licitações.');return}const m=registry().find(x=>x.id===id)||{};const d=document.createElement('dialog');d.className='profile-dialog';d.innerHTML=`<h2>${id?'Editar':'Nova'} licitação</h2><form><label class="field">Nome<input name="nome" required value="${esc(m.nome||'')}"></label><label class="field">Cliente / órgão<input name="cliente" required value="${esc(m.cliente||'')}"></label><label class="field">Ata<input name="ata" value="${esc(m.ata||'')}"></label><label class="field">Pregão<input name="pregao" value="${esc(m.pregao||'')}"></label><label class="field">Secretarias ou setores (separados por vírgula)<input name="secretarias" value="${esc((m.secretarias||['GERAL']).join(', '))}"></label><label class="field">Pasta do Drive (referência opcional)<input name="drive" value="${esc(m.drive||'')}"></label><p class="hint">A nova licitação começa vazia. Cadastre os itens contratados na aba Itens da ata.</p><button class="btn" type="submit">Salvar</button> <button class="btn alt" type="button" data-cancel>Cancelar</button></form>`;document.body.append(d);d.onclose=()=>d.remove();d.querySelector('[data-cancel]').onclick=()=>d.close();d.querySelector('form').onsubmit=e=>{e.preventDefault();const f=new FormData(e.currentTarget);const n={id:id||crypto.randomUUID(),nome:f.get('nome').trim(),cliente:f.get('cliente').trim(),ata:f.get('ata').trim(),pregao:f.get('pregao').trim(),secretarias:[...new Set(f.get('secretarias').split(',').map(x=>x.trim()).filter(Boolean))],drive:f.get('drive').trim()};if(!n.nome||!n.cliente)return;if(!n.secretarias.length)n.secretarias=['GERAL'];const entries=registry().filter(x=>x.id!==n.id&&x.id!=='arapongas');entries.push(n);if(n.id!=='arapongas'){const base=registry().find(x=>x.id==='arapongas');if(base)entries.unshift(base);}d.close();licEnviar('salvarMeta',{id:n.id,meta:n,abrir:!id});};d.showModal();}
+function editContractItem(index){
+ if(activeLic==='arapongas'||!C[index])return;
+ const v=C[index],d=document.createElement('dialog');d.className='profile-dialog';
+ d.innerHTML=`<h2>Editar item ${esc(v[0])} da ata</h2><form>
+ <label class="field">Código (mantido para preservar vínculos)<input value="${esc(v[0])}" disabled></label>
+ <label class="field">Descrição<input name="desc" required value="${esc(v[1])}"></label>
+ <label class="field">Preço unitário (R$)<input name="price" type="number" min="0" step="0.01" required value="${esc(v[2])}"></label>
+ <label class="field">Quantidade contratada<input name="qty" type="number" min="0" step="1" required value="${esc(v[3])}"></label>
+ <button class="btn" type="submit">Salvar alterações</button> <button class="btn alt" type="button" data-cancel>Cancelar</button></form>`;
+ document.body.append(d);d.onclose=()=>d.remove();d.querySelector('[data-cancel]').onclick=()=>d.close();
+ d.querySelector('form').onsubmit=e=>{e.preventDefault();const f=new FormData(e.currentTarget);const desc=String(f.get('desc')||'').trim(),price=Number(f.get('price')),qty=Number(f.get('qty'));
+ if(!desc||!Number.isFinite(price)||price<0||!Number.isInteger(qty)||qty<0){alert('Confira os valores preenchidos.');return;}
+ S.contractItems[index]=[v[0],desc,price,qty];persist();d.close();refresh();};d.showModal();
+}
+function addContractItem(){const d=document.createElement('dialog');d.className='profile-dialog';d.innerHTML='<h2>Adicionar item da ata</h2><form><label class="field">Código<input name="code" required></label><label class="field">Descrição<input name="desc" required></label><label class="field">Preço unitário (R$)<input name="price" type="number" min="0" step="0.01" required></label><label class="field">Quantidade contratada<input name="qty" type="number" min="1" step="1" required></label><button class="btn" type="submit">Cadastrar</button> <button class="btn alt" type="button" data-cancel>Cancelar</button></form>';document.body.append(d);d.onclose=()=>d.remove();d.querySelector('[data-cancel]').onclick=()=>d.close();d.querySelector('form').onsubmit=e=>{e.preventDefault();const f=new FormData(e.currentTarget),c=f.get('code').trim(),desc=f.get('desc').trim();if(!c||!desc||!/^[\w.-]+$/.test(c)||[...C.map(x=>x[0]),...S.extras.flatMap(x=>[x.codigo,x.id])].some(x=>normalizeCode(x)===normalizeCode(c))){alert('Código inválido ou já cadastrado.');return;}C.push([c,desc,+f.get('price'),+f.get('qty')]);S.contractItems=C;persist();d.close();refresh();};d.showModal();}
+function syncLicHeader(){const m=currentMeta();document.querySelector('.brand-copy h1').textContent=m.nome;document.querySelector('.brand-copy p').textContent=[m.cliente,m.ata?'Ata '+m.ata:'',m.pregao?'Pregão '+m.pregao:'','BZ Engenharia'].filter(Boolean).join(' · ');document.title=m.nome+' | Sistema de gestão';}
+document.addEventListener('click',e=>{const b=e.target.closest('[data-lic-new],[data-lic-open],[data-lic-edit],[data-lic-item],[data-lic-item-edit]');if(!b)return;if(b.hasAttribute('data-lic-new'))licDialog();else if(b.dataset.licOpen)switchLic(b.dataset.licOpen);else if(b.dataset.licEdit)licDialog(b.dataset.licEdit);else if(b.hasAttribute('data-lic-item-edit'))editContractItem(Number(b.dataset.licItemEdit));else addContractItem();});
+
+document.addEventListener('click',e=>{
+ const button=e.target.closest('[data-manual-refresh]');
+ if(!button)return;
+ e.preventDefault();
+ // Sair do campo dispara sua alteração antes de atualizar o painel.
+ const active=document.activeElement;
+ if(active&&active!==button&&typeof active.blur==='function')active.blur();
+ persist();refresh();toast('Dados atualizados nesta aba.');
+});
+
+let savedTheme='light';try{savedTheme=localStorage.getItem(THEME_KEY)||'light'}catch{}setTheme(savedTheme==='dark'?'dark':'light');
+
+/* ---------- Ponte com o Gestão de Projetos ----------
+   A página /licitacao (React) faz login, confere permissão e conversa com o
+   Supabase. Este arquivo só desenha a tela e avisa quando algo mudou. */
+function licEnviar(tipo,corpo){if(window.parent!==window)window.parent.postMessage({lic:1,tipo,...corpo},location.origin)}
+function licAplicar(m){
+  LIC_CAN=m.pode||LIC_CAN;LIC_USER=m.usuario||LIC_USER;
+  LIC_ROWS={};LIC_REG=[];
+  for(const r of m.licitacoes||[]){LIC_ROWS[r.id]={dados:r.dados,originais:r.originais};LIC_REG.push({...r.meta,id:r.id});}
+}
+window.addEventListener('message',e=>{
+  if(e.origin!==location.origin||!e.data||!e.data.lic)return;const m=e.data;
+  if(m.tipo==='iniciar'){
+    licAplicar(m);
+    if(m.abrir&&LIC_ROWS[m.abrir])activeLic=m.abrir;else if(!LIC_ROWS[activeLic])activeLic=LIC_REG[0]?.id||'arapongas';
+    STORAGE_KEY=activeLic==='arapongas'?BASE_KEY:BASE_KEY+'_'+activeLic;
+    S=load();applyLicCatalog();activitySnapshot=JSON.stringify(S);
+    if(m.trocar)tab='resumo';
+    enterProfile(LIC_USER);syncLicHeader?.();
+  }else if(m.tipo==='atualizar'){
+    // Outra pessoa salvou: troca os dados por baixo e redesenha.
+    const r=(m.licitacoes||[]).find(x=>x.id===activeLic);
+    licAplicar(m);
+    if(r){S=structuredClone(r.dados);applyLicCatalog();activitySnapshot=JSON.stringify(S);refresh();}
+    if(m.aviso)toast(m.aviso);
+  }else if(m.tipo==='aviso'){toast(m.texto)}
+});
+if(window.parent===window){document.body.innerHTML='<p style="font:15px system-ui;padding:40px;text-align:center">Abra este sistema pelo <a href="/licitacao">Gestão de Projetos</a>.</p>';}
+else licEnviar('pronto',{});
+</script></body></html>
