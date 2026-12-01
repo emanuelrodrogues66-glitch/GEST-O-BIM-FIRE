@@ -278,6 +278,27 @@ export const PERMISSOES: Permissao[] = [
     sensivel: true,
   },
 
+  // ---------------------------------------------------------- Licitação
+  {
+    codigo: 'licitacao.ver',
+    rotulo: 'Ver a Licitação',
+    descricao: 'Abrir empenhos, separações, NFCe, orçamentos e o saldo da ata.',
+    grupo: 'Licitação',
+  },
+  {
+    codigo: 'licitacao.editar',
+    rotulo: 'Trabalhar na Licitação',
+    descricao: 'Lançar empenho, separação, entrega, NFCe e orçamento.',
+    grupo: 'Licitação',
+  },
+  {
+    codigo: 'licitacao.administrar',
+    rotulo: 'Administrar licitações',
+    descricao: 'Criar e editar licitações, importar backup e restaurar o histórico original.',
+    grupo: 'Licitação',
+    sensivel: true,
+  },
+
   // ---------------------------------------------------------- administração
   {
     codigo: 'equipe.editar',

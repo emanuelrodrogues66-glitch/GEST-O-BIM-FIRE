@@ -6,6 +6,7 @@ import PontoPage from './components/PontoPage.tsx'
 import ComercialPage from './components/ComercialPage.tsx'
 import MefPage from './components/MefPage.tsx'
 import SenappenPage from './components/SenappenPage.tsx'
+import LicitacaoPage from './components/LicitacaoPage.tsx'
 import FormularioParceiro from './components/FormularioParceiro.tsx'
 
 // O cartão ponto mora em /ponto, endereço próprio: dá para abrir numa aba
@@ -34,7 +35,9 @@ document.title = ehFormulario
         ? 'MEF Instalações'
         : rota === '/senappen'
           ? 'Checklist SENAPPEN — BIM Fire'
-          : 'Gestão de Projetos — BIM Fire'
+          : rota === '/licitacao'
+            ? 'Licitação — BIM Fire'
+            : 'Gestão de Projetos — BIM Fire'
 
 createRoot(document.getElementById('root')!).render(
   <StrictMode>
@@ -48,6 +51,8 @@ createRoot(document.getElementById('root')!).render(
       <SenappenPage />
     ) : rota === '/mef' ? (
       <MefPage />
+    ) : rota === '/licitacao' ? (
+      <LicitacaoPage />
 
     ) : (
       <App />
